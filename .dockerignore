@@ -1,0 +1,6 @@
+# Start from nothing and allow only what the image needs, so a key or a database can never slip in.
+*
+!requirements.txt
+!app
+**/__pycache__
+**/.env*

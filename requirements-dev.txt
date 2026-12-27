@@ -1,0 +1,5 @@
+# Everything in the app, plus synthetic documents, tests and lint
+-r requirements.txt
+reportlab==5.1.0
+pytest==9.2.0
+ruff==0.17.8

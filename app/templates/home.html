@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% macro status(value) %}<span class="pill {{ value }}">{{ value | replace("_", " ") | capitalize }}</span>{% endmacro %}
+{% block main %}
+<h1>Turn a financial document into checked data</h1>
+<p class="lead">An AI model reads the page. Ordinary code then checks the sums, GSTINs and balances.
+  If a check fails or the model is unsure, you confirm the values.</p>
+
+<section class="card" aria-labelledby="upload-title">
+  <h2 id="upload-title">Upload a document</h2>
+  <form id="upload" data-max-bytes="{{ max_bytes }}">
+    <label for="file">Invoice, receipt or bank statement</label>
+    <input type="file" id="file" name="file" accept=".pdf,.png,.jpg,.jpeg" aria-describedby="file-help" required>
+    <p id="file-help" class="quiet">PDF, PNG or JPG, up to {{ max_bytes // 1048576 }} MB and {{ max_pages }} pages.</p>
+    <button>Read this document</button>
+  </form>
+
+  <h3>Or try a sample</h3>
+  <ul class="samples">
+    {% for s in samples %}
+    <li>
+      <strong>{{ s.title }}</strong>
+      <span class="quiet">{{ s.note }}</span>
+      <span class="actions">
+        <button type="button" class="secondary" data-sample="{{ s.file }}">Try it<span class="hidden">: {{ s.title }}</span></button>
+        <a href="/static/samples/{{ s.file }}" target="_blank">View file<span class="hidden"> of {{ s.title }}</span></a>
+      </span>
+    </li>
+    {% endfor %}
+  </ul>
+  <p id="message" class="message" role="status"></p>
+  <noscript><p class="error">Uploading needs JavaScript.</p></noscript>
+</section>
+
+<p class="notice"><strong>Please don't upload real documents.</strong> Pages are sent to Google's Gemini, and on its free plan
+  Google may use them to improve its products. Only this browser can see your uploads here. They are deleted after
+  {{ hours }} hours, or as soon as you delete them.</p>
+
+<section aria-labelledby="list-title">
+<h2 id="list-title">Your documents</h2>
+{% if documents %}
+<div class="scroll">
+<table>
+  <thead><tr><th scope="col">File</th><th scope="col">Type</th><th scope="col">Status</th><th scope="col">Uploaded (UTC)</th></tr></thead>
+  <tbody>
+  {% for d in documents %}
+  <tr>
+    <td><a href="/review/{{ d.id }}">{{ d.filename }}</a></td>
+    <td>{{ d.doc_type | replace("_", " ") | capitalize }}</td>
+    <td>{{ status(d.status) }}</td>
+    <td>{{ d.created_at[:16] | replace("T", " ") }}</td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% else %}
+<p class="quiet">Nothing uploaded yet. The samples above are the quickest way to see how it works.</p>
+{% endif %}
+</section>
+{% endblock %}

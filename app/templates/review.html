@@ -1,0 +1,111 @@
+{% extends "base.html" %}
+{% block title %}{{ row.filename }} – FinDoc Extractor{% endblock %}
+{% macro sentence(text) %}{{ text[:1] | upper }}{{ text[1:] }}{% endmacro %}
+{% macro badge(field) %}{% set c = result.confidence[field] %}
+<span class="badge {{ 'bad' if c.score < threshold else 'good' if c.score > 0.9 else 'neutral' }}">{{ confidence_label(c.score) }}</span>
+{% endmacro %}
+{% macro why(field) %}{% if result.confidence[field].reasons %}
+<div class="why" id="why-{{ field }}">{% for reason in result.confidence[field].reasons %}<div>{{ sentence(reason) }}</div>{% endfor %}</div>
+{% endif %}{% endmacro %}
+{% macro words(name) %}{{ name | replace("_", " ") | capitalize | replace("Doc ", "Document ") | replace("gstin", "GSTIN") | replace("Cgst", "CGST") | replace("Sgst", "SGST") | replace("Igst", "IGST") }}{% endmacro %}
+
+{% block main %}
+<p><a href="/">← Your documents</a></p>
+<div class="title">
+  <div>
+    <h1>{{ row.filename }}</h1>
+    <p class="quiet">{{ row.doc_type | replace("_", " ") | capitalize }} · read by {{ result.model }}</p>
+  </div>
+  <span class="pill {{ row.status }}">{{ row.status | replace("_", " ") | capitalize }}</span>
+</div>
+
+<div class="actions bar">
+  <a class="button secondary" href="/documents/{{ row.id }}/export.csv">Download CSV</a>
+  <a class="button secondary" href="/documents/{{ row.id }}" download="findoc-{{ row.id[:8] }}.json">Download JSON</a>
+  <button type="button" class="danger" data-delete="{{ row.id }}">Delete document</button>
+  <span id="message" class="message" role="status"></span>
+</div>
+
+{% if errors %}
+<div class="error" role="alert"><strong>Nothing was saved yet.</strong>
+  <ul>{% for e in errors %}<li>{{ sentence(e) }}</li>{% endfor %}</ul></div>
+{% elif row.status == "needs_review" %}
+<div class="attention"><strong>Please check {{ to_check | length }} field{{ "" if to_check | length == 1 else "s" }} against the page:</strong>
+  {% for f in to_check %}<a href="#{{ f }}">{{ words(f) }}</a>{{ ", " if not loop.last }}{% endfor %}.
+  If the paper itself is wrong, leave the values as printed and approve.</div>
+{% elif row.status == "auto_approved" %}
+<div class="ok">No check failed and the model reported no doubts, so this was approved without a person.
+  Fields marked “no rule to check it” could still be misread.</div>
+{% elif row.status == "approved" and failed %}
+<div class="attention"><strong>Approved as printed.</strong> These checks still fail:
+  <ul>{% for c in failed %}<li>{{ sentence(c.message) }}</li>{% endfor %}</ul></div>
+{% endif %}
+
+<div class="split">
+  <section aria-label="Original document" class="paper" tabindex="0">
+    {% for n in range(1, page_count + 1) %}
+    <img src="/documents/{{ row.id }}/pages/{{ n }}" alt="Page {{ n }} of {{ page_count }} of the uploaded document">
+    {% endfor %}
+  </section>
+
+  <form method="post">
+    <h2>Values</h2>
+    <p class="quiet">Amounts in rupees, dates as dd/mm/yyyy.</p>
+    {% for field, c in result.confidence.items() if field not in tables and field != "doc_type" %}
+    <div class="field{% if c.score < threshold %} low{% endif %}">
+      {% if editable %}<label for="{{ field }}">{{ words(field) }}</label>{% else %}<span class="name" id="{{ field }}">{{ words(field) }}</span>{% endif %}
+      {{ badge(field) if raw[field] or c.score < threshold }}
+      {% if editable %}
+      <input type="text" id="{{ field }}" name="{{ field }}" value="{{ raw[field] or '' }}" maxlength="{{ max_cell }}"{% if c.reasons %} aria-describedby="why-{{ field }}"{% endif %}>
+      {% else %}
+      <div class="value">{{ raw[field] or "–" }}</div>
+      {% endif %}
+      {{ why(field) }}
+    </div>
+    {% endfor %}
+
+    {% for name, rows in tables.items() %}
+    <div class="{% if result.confidence[name].score < threshold %}low {% endif %}block">
+    <h2 id="{{ name }}">{{ words(name) }} {{ badge(name) }}</h2>
+    {{ why(name) }}
+    <div class="scroll" tabindex="0" role="region" aria-label="{{ words(name) }}">
+    <table class="cells">
+      <thead><tr><th scope="col">Row</th>{% for column in rows[0] if rows %}<th scope="col">{{ words(column) }}</th>{% endfor %}</tr></thead>
+      <tbody>
+      {% for r in rows %}{% set number = loop.index0 %}
+      <tr><td>{{ number + 1 }}</td>{% for column, value in r.items() %}<td class="{{ column }}">{% if editable %}<input type="text" aria-label="Row {{ number + 1 }} {{ words(column) }}" name="{{ name }}.{{ number }}.{{ column }}" value="{{ value or '' }}" maxlength="{{ max_cell }}">{% else %}{{ value or "" }}{% endif %}</td>{% endfor %}</tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    </div>
+    {% if editable %}<p class="quiet">To delete a row, clear all its cells. To add one, use the empty rows at the end.</p>{% endif %}
+    </div>
+    {% endfor %}
+
+    {% if editable %}
+    <div class="decide">
+      <label for="reviewer">Your name, for the audit trail</label>
+      <input type="text" id="reviewer" name="reviewer" autocomplete="name" maxlength="80">
+      <div class="actions">
+        <button name="action" value="approve">Approve these values</button>
+        <button name="action" value="reject" class="danger">Reject document</button>
+      </div>
+    </div>
+    {% endif %}
+  </form>
+</div>
+
+{% if audit %}
+<h2>Audit trail</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Audit trail">
+<table>
+  <thead><tr><th scope="col">When (UTC)</th><th scope="col">Who</th><th scope="col">Action</th><th scope="col">Field</th><th scope="col">Old value</th><th scope="col">New value</th></tr></thead>
+  <tbody>
+  {% for a in audit %}
+  <tr><td>{{ a.at[:19] | replace("T", " ") }}</td><td>{{ a.reviewer }}</td><td>{{ a.action | capitalize }}</td><td>{{ words(a.field) if a.field else "" }}</td><td>{{ a.old_value or "" }}</td><td>{{ a.new_value or "" }}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% endif %}
+{% endblock %}

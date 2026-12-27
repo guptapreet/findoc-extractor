@@ -1,0 +1,19 @@
+line-length = 125
+target-version = "py310"
+
+[lint]
+# E/F/W: mistakes and style, I: import order, B: common bugs, S: security, UP: old syntax
+select = ["E", "F", "W", "I", "B", "S", "UP"]
+ignore = [
+  "S311",  # random is only used to spread out retries, not for secrets
+  "E731",  # short lambdas with a name are fine
+  "UP007",  # Union[...] is needed inside Annotated on older Pythons
+  "UP017",  # timezone.utc and datetime.UTC are the same thing
+]
+
+[lint.flake8-bugbear]
+extend-immutable-calls = ["fastapi.Depends"]
+
+[lint.per-file-ignores]
+"tests/*" = ["S"]  # tests use assert and made-up keys
+"evals/*" = ["S", "E501"]

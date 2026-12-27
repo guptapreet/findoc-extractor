@@ -1,0 +1,45 @@
+# GitHub only runs workflows from .github/workflows at the TOP of a repository.
+# - If this folder becomes its own repository, this file works as it is.
+# - If it stays inside the portfolio repository, copy this file to the top-level .github/workflows
+#   and change FOLDER below to 02-findoc-extractor.
+name: findoc-extractor
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  FOLDER: .
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r "$FOLDER/requirements-dev.txt"
+      - run: cd "$FOLDER" && ruff check .
+      - run: cd "$FOLDER" && python -m pytest   # no key needed: the model is a fake
+
+  docker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - run: docker build -t findoc "$FOLDER"
+      - name: It runs as a normal user, starts and answers
+        run: |
+          test "$(docker run --rm findoc id -u)" = 10001
+          docker run -d --name findoc --memory 512m -p 8000:8000 findoc
+          for attempt in $(seq 20); do
+            curl --fail --silent http://localhost:8000/healthz && exit 0
+            sleep 1
+          done
+          docker logs findoc
+          exit 1

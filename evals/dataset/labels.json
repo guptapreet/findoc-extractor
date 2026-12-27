@@ -1,0 +1,3509 @@
+[
+ {
+  "file": "invoice_01.pdf",
+  "split": "dev",
+  "layout": "classic",
+  "noisy": false,
+  "defect": "wrong_total",
+  "document": {
+   "doc_type": "invoice",
+   "seller_name": "Tin Kettle Foods",
+   "seller_gstin": "33SFGZY0000G1ZW",
+   "buyer_name": "Demo Retail LLP",
+   "buyer_gstin": "33QCVLV0000H1ZI",
+   "doc_number": "TX-8142",
+   "doc_date": "2026-07-28",
+   "line_items": [
+    {
+     "description": "LED bulb 9W",
+     "quantity": "9",
+     "unit_price": 267000,
+     "amount": 2403000
+    },
+    {
+     "description": "Filter coffee 200g",
+     "quantity": "4",
+     "unit_price": 368575,
+     "amount": 1474300
+    }
+   ],
+   "subtotal": 3877300,
+   "cgst": 96932,
+   "sgst": 96932,
+   "igst": null,
+   "total": 4161164
+  }
+ },
+ {
+  "file": "invoice_02.pdf",
+  "split": "heldout",
+  "layout": "modern",
+  "noisy": false,
+  "defect": "bad_gstin",
+  "document": {
+   "doc_type": "invoice",
+   "seller_name": "Moonlit Stationers",
+   "seller_gstin": "07VZNST0000G1ZA",
+   "buyer_name": "Sample Studio",
+   "buyer_gstin": "29PZNVP0000C1Z1",
+   "doc_number": "TX-9933",
+   "doc_date": "2026-06-09",
+   "line_items": [
+    {
+     "description": "Steel bracket 4in",
+     "quantity": "8",
+     "unit_price": 59750,
+     "amount": 478000
+    },
+    {
+     "description": "Filter coffee 200g",
+     "quantity": "1",
+     "unit_price": 349250,
+     "amount": 349250
+    },
+    {
+     "description": "Notebook ruled",
+     "quantity": "6",
+     "unit_price": 190875,
+     "amount": 1145250
+    },
+    {
+     "description": "Printer toner",
+     "quantity": "2",
+     "unit_price": 165375,
+     "amount": 330750
+    }
+   ],
+   "subtotal": 2303250,
+   "cgst": null,
+   "sgst": null,
+   "igst": 414584,
+   "total": 2717834
+  }
+ },
+ {
+  "file": "invoice_03.pdf",
+  "split": "dev",
+  "layout": "typewriter",
+  "noisy": false,
+  "defect": "unequal_gst",
+  "document": {
+   "doc_type": "invoice",
+   "seller_name": "Tin Kettle Foods",
+   "seller_gstin": "33JESMU0000H1ZN",
+   "buyer_name": "Placeholder Foods Pvt Ltd",
+   "buyer_gstin": null,
+   "doc_number": "TX-7946",
+   "doc_date": "2026-04-24",
+   "line_items": [
+    {
+     "description": "Packing tape",
+     "quantity": "11",
+     "unit_price": 289075,
+     "amount": 3179825
+    },
+    {
+     "description": "Masala chai",
+     "quantity": "11",
+     "unit_price": 194250,
+     "amount": 2136750
+    },
+    {
+     "description": "Steel bracket 4in",
+     "quantity": "9",
+     "unit_price": 166650,
+     "amount": 1499850
+    }
+   ],
+   "subtotal": 6816425,
+   "cgst": 45000,
+   "sgst": 40000,
+   "igst": null,
+   "total": 6901425
+  }
+ },
+ {
+  "file": "invoice_04.png",
+  "split": "heldout",
+  "layout": "classic",
+  "noisy": false,
+  "defect": "wrong_line_amount",
+  "document": {
+   "doc_type": "invoice",
+   "seller_name": "Moonlit Stationers",
+   "seller_gstin": "24DHPUY0000H1Z5",
+   "buyer_name": "Example Traders",
+   "buyer_gstin": "24FQUYS0000F1ZH",
+   "doc_number": "INV-1610",
+   "doc_date": "2025-10-01",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "quantity": "12",
+     "unit_price": 295450,
+     "amount": 3555400
+    },
+    {
+     "description": "Notebook ruled",
+     "quantity": "8",
+     "unit_price": 379600,
+     "amount": 3036800
+    },
+    {
+     "description": "LED bulb 9W",
+     "quantity": "7",
+     "unit_price": 347075,
+     "amount": 2429525
+    },
+    {
+     "description": "Masala chai",
+     "quantity": "2",
+     "unit_price": 267650,
+     "amount": 535300
+    },
+    {
+     "description": "Desk lamp",
+     "quantity": "8",
+     "unit_price": 153600,
+     "amount": 1228800
+    },
+    {
+     "description": "Extension cord",
+     "quantity": "4",
+     "unit_price": 308175,
+     "amount": 1232700
+    }
+   ],
+   "subtotal": 12018525,
+   "cgst": 300213,
+   "sgst": 300213,
+   "igst": null,
+   "total": 12618951
+  }
+ },
+ {
+  "file": "invoice_05.png",
+  "split": "dev",
+  "layout": "modern",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "invoice",
+   "seller_name": "Nimbus Paper Works",
+   "seller_gstin": "29PVDNL0000F1ZX",
+   "buyer_name": "Demo Retail LLP",
+   "buyer_gstin": "29NHHHC0000H1Z6",
+   "doc_number": "INV-5785",
+   "doc_date": "2026-08-27",
+   "line_items": [
+    {
+     "description": "Masala chai",
+     "quantity": "5",
+     "unit_price": 36575,
+     "amount": 182875
+    },
+    {
+     "description": "Packing tape",
+     "quantity": "11",
+     "unit_price": 67500,
+     "amount": 742500
+    },
+    {
+     "description": "Printer toner",
+     "quantity": "10",
+     "unit_price": 127375,
+     "amount": 1273750
+    },
+    {
+     "description": "Notebook ruled",
+     "quantity": "7",
+     "unit_price": 332900,
+     "amount": 2330300
+    },
+    {
+     "description": "LED bulb 9W",
+     "quantity": "9",
+     "unit_price": 332500,
+     "amount": 2992500
+    },
+    {
+     "description": "Extension cord",
+     "quantity": "7",
+     "unit_price": 7700,
+     "amount": 53900
+    }
+   ],
+   "subtotal": 7575825,
+   "cgst": 681824,
+   "sgst": 681824,
+   "igst": null,
+   "total": 8939473
+  }
+ },
+ {
+  "file": "invoice_06.png",
+  "split": "dev",
+  "layout": "typewriter",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "invoice",
+   "seller_name": "Quickfern Hardware",
+   "seller_gstin": "29MHMCV0000E1ZZ",
+   "buyer_name": "Placeholder Foods Pvt Ltd",
+   "buyer_gstin": "07EEMZV0000E1Z8",
+   "doc_number": "B-8832",
+   "doc_date": "2026-05-01",
+   "line_items": [
+    {
+     "description": "Masala chai",
+     "quantity": "1",
+     "unit_price": 267500,
+     "amount": 267500
+    },
+    {
+     "description": "Steel bracket 4in",
+     "quantity": "8",
+     "unit_price": 357500,
+     "amount": 2860000
+    },
+    {
+     "description": "Extension cord",
+     "quantity": "8",
+     "unit_price": 293200,
+     "amount": 2345600
+    },
+    {
+     "description": "A4 paper ream",
+     "quantity": "3",
+     "unit_price": 266400,
+     "amount": 799200
+    },
+    {
+     "description": "Filter coffee 200g",
+     "quantity": "9",
+     "unit_price": 368400,
+     "amount": 3315600
+    },
+    {
+     "description": "LED bulb 9W",
+     "quantity": "3",
+     "unit_price": 272800,
+     "amount": 818400
+    }
+   ],
+   "subtotal": 10406300,
+   "cgst": null,
+   "sgst": null,
+   "igst": 520316,
+   "total": 10926616
+  }
+ },
+ {
+  "file": "invoice_07.jpg",
+  "split": "heldout",
+  "layout": "classic",
+  "noisy": true,
+  "defect": null,
+  "document": {
+   "doc_type": "invoice",
+   "seller_name": "Tin Kettle Foods",
+   "seller_gstin": "27CGYES0000F1Z0",
+   "buyer_name": "Placeholder Foods Pvt Ltd",
+   "buyer_gstin": "27PPFHG0000C1ZZ",
+   "doc_number": "TX-9477",
+   "doc_date": "2026-07-03",
+   "line_items": [
+    {
+     "description": "Masala chai",
+     "quantity": "8",
+     "unit_price": 266450,
+     "amount": 2131600
+    },
+    {
+     "description": "A4 paper ream",
+     "quantity": "7",
+     "unit_price": 225200,
+     "amount": 1576400
+    },
+    {
+     "description": "Steel bracket 4in",
+     "quantity": "1",
+     "unit_price": 146100,
+     "amount": 146100
+    }
+   ],
+   "subtotal": 3854100,
+   "cgst": 96352,
+   "sgst": 96352,
+   "igst": null,
+   "total": 4046804
+  }
+ },
+ {
+  "file": "invoice_08.jpg",
+  "split": "dev",
+  "layout": "modern",
+  "noisy": true,
+  "defect": null,
+  "document": {
+   "doc_type": "invoice",
+   "seller_name": "Nimbus Paper Works",
+   "seller_gstin": "27KPKQP0000C1Z7",
+   "buyer_name": "Sample Studio",
+   "buyer_gstin": "27GHVGB0000A1ZK",
+   "doc_number": "INV-5521",
+   "doc_date": "2026-07-30",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "quantity": "2",
+     "unit_price": 35775,
+     "amount": 71550
+    },
+    {
+     "description": "Printer toner",
+     "quantity": "6",
+     "unit_price": 372900,
+     "amount": 2237400
+    }
+   ],
+   "subtotal": 2308950,
+   "cgst": 57724,
+   "sgst": 57724,
+   "igst": null,
+   "total": 2424398
+  }
+ },
+ {
+  "file": "invoice_09.jpg",
+  "split": "heldout",
+  "layout": "typewriter",
+  "noisy": true,
+  "defect": null,
+  "document": {
+   "doc_type": "invoice",
+   "seller_name": "Nimbus Paper Works",
+   "seller_gstin": "24ZSKPU0000E1ZL",
+   "buyer_name": "Example Traders",
+   "buyer_gstin": "29YBQMR0000B1ZK",
+   "doc_number": "TX-8914",
+   "doc_date": "2025-12-27",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "quantity": "8",
+     "unit_price": 133450,
+     "amount": 1067600
+    },
+    {
+     "description": "Packing tape",
+     "quantity": "1",
+     "unit_price": 385300,
+     "amount": 385300
+    },
+    {
+     "description": "LED bulb 9W",
+     "quantity": "8",
+     "unit_price": 329250,
+     "amount": 2634000
+    },
+    {
+     "description": "Steel bracket 4in",
+     "quantity": "4",
+     "unit_price": 340850,
+     "amount": 1363400
+    }
+   ],
+   "subtotal": 5450300,
+   "cgst": null,
+   "sgst": null,
+   "igst": 981054,
+   "total": 6431354
+  }
+ },
+ {
+  "file": "invoice_10.pdf",
+  "split": "dev",
+  "layout": "classic",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "invoice",
+   "seller_name": "Tin Kettle Foods",
+   "seller_gstin": "33CZSBF0000C1ZZ",
+   "buyer_name": "Example Traders",
+   "buyer_gstin": "33NPADB0000C1ZQ",
+   "doc_number": "TX-4228",
+   "doc_date": "2026-03-05",
+   "line_items": [
+    {
+     "description": "Packing tape",
+     "quantity": "2",
+     "unit_price": 130475,
+     "amount": 260950
+    },
+    {
+     "description": "Masala chai",
+     "quantity": "12",
+     "unit_price": 176700,
+     "amount": 2120400
+    },
+    {
+     "description": "LED bulb 9W",
+     "quantity": "2",
+     "unit_price": 321400,
+     "amount": 642800
+    },
+    {
+     "description": "Desk lamp",
+     "quantity": "3",
+     "unit_price": 16700,
+     "amount": 50100
+    },
+    {
+     "description": "Filter coffee 200g",
+     "quantity": "8",
+     "unit_price": 64950,
+     "amount": 519600
+    },
+    {
+     "description": "Extension cord",
+     "quantity": "11",
+     "unit_price": 307975,
+     "amount": 3387725
+    }
+   ],
+   "subtotal": 6981575,
+   "cgst": 174539,
+   "sgst": 174539,
+   "igst": null,
+   "total": 7330653
+  }
+ },
+ {
+  "file": "invoice_11.pdf",
+  "split": "dev",
+  "layout": "modern",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "invoice",
+   "seller_name": "Quickfern Hardware",
+   "seller_gstin": "24HNZGZ0000G1Z8",
+   "buyer_name": "Placeholder Foods Pvt Ltd",
+   "buyer_gstin": "24EPRDN0000C1Z5",
+   "doc_number": "B-146",
+   "doc_date": "2026-08-17",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "quantity": "8",
+     "unit_price": 143550,
+     "amount": 1148400
+    },
+    {
+     "description": "Masala chai",
+     "quantity": "9",
+     "unit_price": 243050,
+     "amount": 2187450
+    },
+    {
+     "description": "Notebook ruled",
+     "quantity": "4",
+     "unit_price": 127100,
+     "amount": 508400
+    },
+    {
+     "description": "LED bulb 9W",
+     "quantity": "3",
+     "unit_price": 164250,
+     "amount": 492750
+    },
+    {
+     "description": "Steel bracket 4in",
+     "quantity": "9",
+     "unit_price": 337100,
+     "amount": 3033900
+    },
+    {
+     "description": "Printer toner",
+     "quantity": "2",
+     "unit_price": 333100,
+     "amount": 666200
+    }
+   ],
+   "subtotal": 8037100,
+   "cgst": 200928,
+   "sgst": 200928,
+   "igst": null,
+   "total": 8438956
+  }
+ },
+ {
+  "file": "invoice_12.pdf",
+  "split": "heldout",
+  "layout": "typewriter",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "invoice",
+   "seller_name": "Quickfern Hardware",
+   "seller_gstin": "24KTSUD0000D1ZZ",
+   "buyer_name": "Placeholder Foods Pvt Ltd",
+   "buyer_gstin": "24BXGZZ0000G1ZA",
+   "doc_number": "TX-8617",
+   "doc_date": "2026-02-25",
+   "line_items": [
+    {
+     "description": "Desk lamp",
+     "quantity": "5",
+     "unit_price": 29000,
+     "amount": 145000
+    },
+    {
+     "description": "Masala chai",
+     "quantity": "2",
+     "unit_price": 299350,
+     "amount": 598700
+    },
+    {
+     "description": "Steel bracket 4in",
+     "quantity": "11",
+     "unit_price": 350100,
+     "amount": 3851100
+    },
+    {
+     "description": "Filter coffee 200g",
+     "quantity": "2",
+     "unit_price": 396850,
+     "amount": 793700
+    }
+   ],
+   "subtotal": 5388500,
+   "cgst": 134712,
+   "sgst": 134712,
+   "igst": null,
+   "total": 5657924
+  }
+ },
+ {
+  "file": "invoice_13.png",
+  "split": "dev",
+  "layout": "classic",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "invoice",
+   "seller_name": "Blue Teapot Supplies",
+   "seller_gstin": "33CDMFA0000H1Z1",
+   "buyer_name": "Example Traders",
+   "buyer_gstin": "24DNZYB0000B1Z9",
+   "doc_number": "TX-2629",
+   "doc_date": "2025-12-28",
+   "line_items": [
+    {
+     "description": "Desk lamp",
+     "quantity": "1",
+     "unit_price": 271500,
+     "amount": 271500
+    },
+    {
+     "description": "Notebook ruled",
+     "quantity": "6",
+     "unit_price": 380500,
+     "amount": 2283000
+    }
+   ],
+   "subtotal": 2554500,
+   "cgst": null,
+   "sgst": null,
+   "igst": 127724,
+   "total": 2682224
+  }
+ },
+ {
+  "file": "invoice_14.png",
+  "split": "heldout",
+  "layout": "modern",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "invoice",
+   "seller_name": "Tin Kettle Foods",
+   "seller_gstin": "29WPNRS0000A1ZN",
+   "buyer_name": "Demo Retail LLP",
+   "buyer_gstin": "29YQGJN0000D1Z5",
+   "doc_number": "TX-2205",
+   "doc_date": "2026-02-11",
+   "line_items": [
+    {
+     "description": "Masala chai",
+     "quantity": "8",
+     "unit_price": 189250,
+     "amount": 1514000
+    },
+    {
+     "description": "Extension cord",
+     "quantity": "9",
+     "unit_price": 98000,
+     "amount": 882000
+    },
+    {
+     "description": "A4 paper ream",
+     "quantity": "12",
+     "unit_price": 289000,
+     "amount": 3468000
+    },
+    {
+     "description": "Packing tape",
+     "quantity": "10",
+     "unit_price": 239000,
+     "amount": 2390000
+    },
+    {
+     "description": "LED bulb 9W",
+     "quantity": "4",
+     "unit_price": 256475,
+     "amount": 1025900
+    },
+    {
+     "description": "Desk lamp",
+     "quantity": "11",
+     "unit_price": 377900,
+     "amount": 4156900
+    }
+   ],
+   "subtotal": 13436800,
+   "cgst": 335920,
+   "sgst": 335920,
+   "igst": null,
+   "total": 14108640
+  }
+ },
+ {
+  "file": "invoice_15.png",
+  "split": "dev",
+  "layout": "typewriter",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "invoice",
+   "seller_name": "Tin Kettle Foods",
+   "seller_gstin": "33CPWJP0000C1ZO",
+   "buyer_name": "Sample Studio",
+   "buyer_gstin": "33DAZPD0000G1Z7",
+   "doc_number": "INV-6342",
+   "doc_date": "2026-01-03",
+   "line_items": [
+    {
+     "description": "LED bulb 9W",
+     "quantity": "7",
+     "unit_price": 3575,
+     "amount": 25025
+    },
+    {
+     "description": "Desk lamp",
+     "quantity": "7",
+     "unit_price": 22400,
+     "amount": 156800
+    },
+    {
+     "description": "A4 paper ream",
+     "quantity": "9",
+     "unit_price": 129400,
+     "amount": 1164600
+    },
+    {
+     "description": "Packing tape",
+     "quantity": "7",
+     "unit_price": 43700,
+     "amount": 305900
+    }
+   ],
+   "subtotal": 1652325,
+   "cgst": 148709,
+   "sgst": 148709,
+   "igst": null,
+   "total": 1949743
+  }
+ },
+ {
+  "file": "invoice_16.jpg",
+  "split": "dev",
+  "layout": "classic",
+  "noisy": true,
+  "defect": null,
+  "document": {
+   "doc_type": "invoice",
+   "seller_name": "Moonlit Stationers",
+   "seller_gstin": "07CYGKV0000C1Z9",
+   "buyer_name": "Example Traders",
+   "buyer_gstin": "07YMJJM0000C1ZJ",
+   "doc_number": "INV-2384",
+   "doc_date": "2026-03-03",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "quantity": "4",
+     "unit_price": 214875,
+     "amount": 859500
+    },
+    {
+     "description": "LED bulb 9W",
+     "quantity": "1",
+     "unit_price": 290050,
+     "amount": 290050
+    },
+    {
+     "description": "Printer toner",
+     "quantity": "6",
+     "unit_price": 197175,
+     "amount": 1183050
+    }
+   ],
+   "subtotal": 2332600,
+   "cgst": 58315,
+   "sgst": 58315,
+   "igst": null,
+   "total": 2449230
+  }
+ },
+ {
+  "file": "invoice_17.jpg",
+  "split": "heldout",
+  "layout": "modern",
+  "noisy": true,
+  "defect": null,
+  "document": {
+   "doc_type": "invoice",
+   "seller_name": "Tin Kettle Foods",
+   "seller_gstin": "27KCWJZ0000F1ZK",
+   "buyer_name": "Example Traders",
+   "buyer_gstin": "29QTQCU0000F1Z1",
+   "doc_number": "INV-6744",
+   "doc_date": "2026-04-22",
+   "line_items": [
+    {
+     "description": "Filter coffee 200g",
+     "quantity": "1",
+     "unit_price": 374000,
+     "amount": 374000
+    },
+    {
+     "description": "Printer toner",
+     "quantity": "2",
+     "unit_price": 131375,
+     "amount": 262750
+    },
+    {
+     "description": "Masala chai",
+     "quantity": "2",
+     "unit_price": 278650,
+     "amount": 557300
+    },
+    {
+     "description": "Notebook ruled",
+     "quantity": "4",
+     "unit_price": 172200,
+     "amount": 688800
+    }
+   ],
+   "subtotal": 1882850,
+   "cgst": null,
+   "sgst": null,
+   "igst": 338912,
+   "total": 2221762
+  }
+ },
+ {
+  "file": "invoice_18.jpg",
+  "split": "dev",
+  "layout": "typewriter",
+  "noisy": true,
+  "defect": null,
+  "document": {
+   "doc_type": "invoice",
+   "seller_name": "Moonlit Stationers",
+   "seller_gstin": "27FXKLQ0000G1ZX",
+   "buyer_name": "Demo Retail LLP",
+   "buyer_gstin": "27GZZAE0000H1ZA",
+   "doc_number": "INV-8721",
+   "doc_date": "2025-10-30",
+   "line_items": [
+    {
+     "description": "Desk lamp",
+     "quantity": "11",
+     "unit_price": 363475,
+     "amount": 3998225
+    },
+    {
+     "description": "Masala chai",
+     "quantity": "6",
+     "unit_price": 388100,
+     "amount": 2328600
+    },
+    {
+     "description": "Filter coffee 200g",
+     "quantity": "5",
+     "unit_price": 399575,
+     "amount": 1997875
+    },
+    {
+     "description": "Extension cord",
+     "quantity": "5",
+     "unit_price": 22300,
+     "amount": 111500
+    }
+   ],
+   "subtotal": 8436200,
+   "cgst": 210905,
+   "sgst": 210905,
+   "igst": null,
+   "total": 8858010
+  }
+ },
+ {
+  "file": "invoice_19.pdf",
+  "split": "heldout",
+  "layout": "classic",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "invoice",
+   "seller_name": "Moonlit Stationers",
+   "seller_gstin": "29CKFDJ0000G1ZF",
+   "buyer_name": "Demo Retail LLP",
+   "buyer_gstin": "27KJHUU0000B1ZB",
+   "doc_number": "B-2128",
+   "doc_date": "2026-07-19",
+   "line_items": [
+    {
+     "description": "Notebook ruled",
+     "quantity": "7",
+     "unit_price": 82250,
+     "amount": 575750
+    },
+    {
+     "description": "Masala chai",
+     "quantity": "12",
+     "unit_price": 374375,
+     "amount": 4492500
+    },
+    {
+     "description": "LED bulb 9W",
+     "quantity": "3",
+     "unit_price": 374150,
+     "amount": 1122450
+    }
+   ],
+   "subtotal": 6190700,
+   "cgst": null,
+   "sgst": null,
+   "igst": 309536,
+   "total": 6500236
+  }
+ },
+ {
+  "file": "invoice_20.pdf",
+  "split": "dev",
+  "layout": "modern",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "invoice",
+   "seller_name": "Nimbus Paper Works",
+   "seller_gstin": "24FEZJL0000H1ZY",
+   "buyer_name": "Placeholder Foods Pvt Ltd",
+   "buyer_gstin": "29CEGKK0000H1Z9",
+   "doc_number": "B-7456",
+   "doc_date": "2025-12-21",
+   "line_items": [
+    {
+     "description": "Notebook ruled",
+     "quantity": "12",
+     "unit_price": 242175,
+     "amount": 2906100
+    },
+    {
+     "description": "Printer toner",
+     "quantity": "10",
+     "unit_price": 26275,
+     "amount": 262750
+    }
+   ],
+   "subtotal": 3168850,
+   "cgst": null,
+   "sgst": null,
+   "igst": 158442,
+   "total": 3327292
+  }
+ },
+ {
+  "file": "receipt_01.pdf",
+  "split": "dev",
+  "layout": "till",
+  "noisy": false,
+  "defect": "wrong_total",
+  "document": {
+   "doc_type": "receipt",
+   "seller_name": "Test Lane Medicals",
+   "seller_gstin": "29LRKUH0000G1ZQ",
+   "buyer_name": null,
+   "buyer_gstin": null,
+   "doc_number": "B-1066",
+   "doc_date": "2025-11-17",
+   "line_items": [
+    {
+     "description": "Notebook ruled",
+     "quantity": "7",
+     "unit_price": 353900,
+     "amount": 2477300
+    }
+   ],
+   "subtotal": 2477300,
+   "cgst": 222957,
+   "sgst": 222957,
+   "igst": null,
+   "total": 3013214
+  }
+ },
+ {
+  "file": "receipt_02.pdf",
+  "split": "heldout",
+  "layout": "card",
+  "noisy": false,
+  "defect": "impossible_date",
+  "document": {
+   "doc_type": "receipt",
+   "seller_name": "Paper Boat Cafe Sample",
+   "seller_gstin": null,
+   "buyer_name": null,
+   "buyer_gstin": null,
+   "doc_number": "TX-2519",
+   "doc_date": null,
+   "line_items": [
+    {
+     "description": "Extension cord",
+     "quantity": "11",
+     "unit_price": 63050,
+     "amount": 693550
+    },
+    {
+     "description": "Printer toner",
+     "quantity": "8",
+     "unit_price": 375075,
+     "amount": 3000600
+    },
+    {
+     "description": "Filter coffee 200g",
+     "quantity": "4",
+     "unit_price": 246900,
+     "amount": 987600
+    },
+    {
+     "description": "A4 paper ream",
+     "quantity": "6",
+     "unit_price": 243675,
+     "amount": 1462050
+    }
+   ],
+   "subtotal": 6143800,
+   "cgst": null,
+   "sgst": null,
+   "igst": null,
+   "total": 6143800
+  }
+ },
+ {
+  "file": "receipt_03.png",
+  "split": "dev",
+  "layout": "till",
+  "noisy": false,
+  "defect": "wrong_line_amount",
+  "document": {
+   "doc_type": "receipt",
+   "seller_name": "Imaginary Book House",
+   "seller_gstin": "24WZGFS0000E1Z1",
+   "buyer_name": null,
+   "buyer_gstin": null,
+   "doc_number": "INV-3023",
+   "doc_date": "2025-12-01",
+   "line_items": [
+    {
+     "description": "Extension cord",
+     "quantity": "12",
+     "unit_price": 324000,
+     "amount": 3898000
+    },
+    {
+     "description": "Masala chai",
+     "quantity": "11",
+     "unit_price": 194675,
+     "amount": 2141425
+    },
+    {
+     "description": "Packing tape",
+     "quantity": "3",
+     "unit_price": 389175,
+     "amount": 1167525
+    }
+   ],
+   "subtotal": 7206950,
+   "cgst": 647726,
+   "sgst": 647726,
+   "igst": null,
+   "total": 8502402
+  }
+ },
+ {
+  "file": "receipt_04.png",
+  "split": "heldout",
+  "layout": "card",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "receipt",
+   "seller_name": "Test Lane Medicals",
+   "seller_gstin": null,
+   "buyer_name": null,
+   "buyer_gstin": null,
+   "doc_number": "INV-9821",
+   "doc_date": "2026-05-02",
+   "line_items": [
+    {
+     "description": "LED bulb 9W",
+     "quantity": "3",
+     "unit_price": 201200,
+     "amount": 603600
+    }
+   ],
+   "subtotal": 603600,
+   "cgst": null,
+   "sgst": null,
+   "igst": null,
+   "total": 603600
+  }
+ },
+ {
+  "file": "receipt_05.jpg",
+  "split": "dev",
+  "layout": "till",
+  "noisy": true,
+  "defect": null,
+  "document": {
+   "doc_type": "receipt",
+   "seller_name": "Imaginary Book House",
+   "seller_gstin": "07NJJRD0000E1ZP",
+   "buyer_name": null,
+   "buyer_gstin": null,
+   "doc_number": "TX-9254",
+   "doc_date": "2026-07-11",
+   "line_items": [
+    {
+     "description": "Desk lamp",
+     "quantity": "2",
+     "unit_price": 257875,
+     "amount": 515750
+    },
+    {
+     "description": "LED bulb 9W",
+     "quantity": "1",
+     "unit_price": 16600,
+     "amount": 16600
+    }
+   ],
+   "subtotal": 532350,
+   "cgst": 13309,
+   "sgst": 13309,
+   "igst": null,
+   "total": 558968
+  }
+ },
+ {
+  "file": "receipt_06.jpg",
+  "split": "dev",
+  "layout": "card",
+  "noisy": true,
+  "defect": null,
+  "document": {
+   "doc_type": "receipt",
+   "seller_name": "Corner Kirana Demo Store",
+   "seller_gstin": null,
+   "buyer_name": null,
+   "buyer_gstin": null,
+   "doc_number": "INV-3517",
+   "doc_date": "2026-05-21",
+   "line_items": [
+    {
+     "description": "A4 paper ream",
+     "quantity": "4",
+     "unit_price": 295600,
+     "amount": 1182400
+    },
+    {
+     "description": "Desk lamp",
+     "quantity": "6",
+     "unit_price": 230100,
+     "amount": 1380600
+    },
+    {
+     "description": "Steel bracket 4in",
+     "quantity": "1",
+     "unit_price": 124950,
+     "amount": 124950
+    },
+    {
+     "description": "Notebook ruled",
+     "quantity": "2",
+     "unit_price": 89875,
+     "amount": 179750
+    }
+   ],
+   "subtotal": 2867700,
+   "cgst": null,
+   "sgst": null,
+   "igst": null,
+   "total": 2867700
+  }
+ },
+ {
+  "file": "receipt_07.pdf",
+  "split": "heldout",
+  "layout": "till",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "receipt",
+   "seller_name": "Paper Boat Cafe Sample",
+   "seller_gstin": "07TCKXT0000G1Z1",
+   "buyer_name": null,
+   "buyer_gstin": null,
+   "doc_number": "TX-7498",
+   "doc_date": "2026-05-22",
+   "line_items": [
+    {
+     "description": "Steel bracket 4in",
+     "quantity": "6",
+     "unit_price": 308700,
+     "amount": 1852200
+    },
+    {
+     "description": "Desk lamp",
+     "quantity": "4",
+     "unit_price": 262250,
+     "amount": 1049000
+    },
+    {
+     "description": "LED bulb 9W",
+     "quantity": "7",
+     "unit_price": 251100,
+     "amount": 1757700
+    },
+    {
+     "description": "Printer toner",
+     "quantity": "5",
+     "unit_price": 276100,
+     "amount": 1380500
+    }
+   ],
+   "subtotal": 6039400,
+   "cgst": 543546,
+   "sgst": 543546,
+   "igst": null,
+   "total": 7126492
+  }
+ },
+ {
+  "file": "receipt_08.pdf",
+  "split": "dev",
+  "layout": "card",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "receipt",
+   "seller_name": "Corner Kirana Demo Store",
+   "seller_gstin": null,
+   "buyer_name": null,
+   "buyer_gstin": null,
+   "doc_number": "TX-6318",
+   "doc_date": "2026-04-17",
+   "line_items": [
+    {
+     "description": "Masala chai",
+     "quantity": "8",
+     "unit_price": 44075,
+     "amount": 352600
+    },
+    {
+     "description": "Desk lamp",
+     "quantity": "7",
+     "unit_price": 363750,
+     "amount": 2546250
+    },
+    {
+     "description": "Extension cord",
+     "quantity": "7",
+     "unit_price": 205250,
+     "amount": 1436750
+    }
+   ],
+   "subtotal": 4335600,
+   "cgst": null,
+   "sgst": null,
+   "igst": null,
+   "total": 4335600
+  }
+ },
+ {
+  "file": "receipt_09.png",
+  "split": "heldout",
+  "layout": "till",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "receipt",
+   "seller_name": "Test Lane Medicals",
+   "seller_gstin": "29BAGKJ0000C1ZT",
+   "buyer_name": null,
+   "buyer_gstin": null,
+   "doc_number": "B-6102",
+   "doc_date": "2026-02-13",
+   "line_items": [
+    {
+     "description": "Printer toner",
+     "quantity": "7",
+     "unit_price": 195500,
+     "amount": 1368500
+    }
+   ],
+   "subtotal": 1368500,
+   "cgst": 34212,
+   "sgst": 34212,
+   "igst": null,
+   "total": 1436924
+  }
+ },
+ {
+  "file": "receipt_10.png",
+  "split": "dev",
+  "layout": "card",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "receipt",
+   "seller_name": "Test Lane Medicals",
+   "seller_gstin": null,
+   "buyer_name": null,
+   "buyer_gstin": null,
+   "doc_number": "TX-4811",
+   "doc_date": "2026-01-05",
+   "line_items": [
+    {
+     "description": "Notebook ruled",
+     "quantity": "6",
+     "unit_price": 381950,
+     "amount": 2291700
+    },
+    {
+     "description": "LED bulb 9W",
+     "quantity": "10",
+     "unit_price": 328000,
+     "amount": 3280000
+    },
+    {
+     "description": "Printer toner",
+     "quantity": "2",
+     "unit_price": 379400,
+     "amount": 758800
+    }
+   ],
+   "subtotal": 6330500,
+   "cgst": null,
+   "sgst": null,
+   "igst": null,
+   "total": 6330500
+  }
+ },
+ {
+  "file": "receipt_11.jpg",
+  "split": "dev",
+  "layout": "till",
+  "noisy": true,
+  "defect": null,
+  "document": {
+   "doc_type": "receipt",
+   "seller_name": "Paper Boat Cafe Sample",
+   "seller_gstin": "33QBYSX0000G1Z3",
+   "buyer_name": null,
+   "buyer_gstin": null,
+   "doc_number": "TX-7612",
+   "doc_date": "2026-01-13",
+   "line_items": [
+    {
+     "description": "Filter coffee 200g",
+     "quantity": "2",
+     "unit_price": 138875,
+     "amount": 277750
+    },
+    {
+     "description": "A4 paper ream",
+     "quantity": "3",
+     "unit_price": 198250,
+     "amount": 594750
+    },
+    {
+     "description": "Printer toner",
+     "quantity": "4",
+     "unit_price": 335600,
+     "amount": 1342400
+    },
+    {
+     "description": "Packing tape",
+     "quantity": "11",
+     "unit_price": 318400,
+     "amount": 3502400
+    }
+   ],
+   "subtotal": 5717300,
+   "cgst": 514557,
+   "sgst": 514557,
+   "igst": null,
+   "total": 6746414
+  }
+ },
+ {
+  "file": "receipt_12.jpg",
+  "split": "heldout",
+  "layout": "card",
+  "noisy": true,
+  "defect": null,
+  "document": {
+   "doc_type": "receipt",
+   "seller_name": "Paper Boat Cafe Sample",
+   "seller_gstin": null,
+   "buyer_name": null,
+   "buyer_gstin": null,
+   "doc_number": "B-2539",
+   "doc_date": "2026-02-26",
+   "line_items": [
+    {
+     "description": "LED bulb 9W",
+     "quantity": "10",
+     "unit_price": 68800,
+     "amount": 688000
+    },
+    {
+     "description": "Notebook ruled",
+     "quantity": "4",
+     "unit_price": 108400,
+     "amount": 433600
+    },
+    {
+     "description": "Packing tape",
+     "quantity": "3",
+     "unit_price": 144050,
+     "amount": 432150
+    }
+   ],
+   "subtotal": 1553750,
+   "cgst": null,
+   "sgst": null,
+   "igst": null,
+   "total": 1553750
+  }
+ },
+ {
+  "file": "receipt_13.pdf",
+  "split": "dev",
+  "layout": "till",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "receipt",
+   "seller_name": "Corner Kirana Demo Store",
+   "seller_gstin": "07ZUWCY0000G1ZK",
+   "buyer_name": null,
+   "buyer_gstin": null,
+   "doc_number": "TX-6687",
+   "doc_date": "2026-04-06",
+   "line_items": [
+    {
+     "description": "Packing tape",
+     "quantity": "1",
+     "unit_price": 98500,
+     "amount": 98500
+    },
+    {
+     "description": "Masala chai",
+     "quantity": "10",
+     "unit_price": 227650,
+     "amount": 2276500
+    },
+    {
+     "description": "LED bulb 9W",
+     "quantity": "10",
+     "unit_price": 272250,
+     "amount": 2722500
+    },
+    {
+     "description": "Steel bracket 4in",
+     "quantity": "9",
+     "unit_price": 306550,
+     "amount": 2758950
+    }
+   ],
+   "subtotal": 7856450,
+   "cgst": 196411,
+   "sgst": 196411,
+   "igst": null,
+   "total": 8249272
+  }
+ },
+ {
+  "file": "receipt_14.pdf",
+  "split": "heldout",
+  "layout": "card",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "receipt",
+   "seller_name": "Imaginary Book House",
+   "seller_gstin": null,
+   "buyer_name": null,
+   "buyer_gstin": null,
+   "doc_number": "INV-9487",
+   "doc_date": "2026-06-20",
+   "line_items": [
+    {
+     "description": "Notebook ruled",
+     "quantity": "1",
+     "unit_price": 42550,
+     "amount": 42550
+    },
+    {
+     "description": "Extension cord",
+     "quantity": "11",
+     "unit_price": 24900,
+     "amount": 273900
+    },
+    {
+     "description": "Desk lamp",
+     "quantity": "4",
+     "unit_price": 216975,
+     "amount": 867900
+    },
+    {
+     "description": "LED bulb 9W",
+     "quantity": "3",
+     "unit_price": 153875,
+     "amount": 461625
+    }
+   ],
+   "subtotal": 1645975,
+   "cgst": null,
+   "sgst": null,
+   "igst": null,
+   "total": 1645975
+  }
+ },
+ {
+  "file": "receipt_15.png",
+  "split": "dev",
+  "layout": "till",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "receipt",
+   "seller_name": "Test Lane Medicals",
+   "seller_gstin": "24XFCTE0000G1ZQ",
+   "buyer_name": null,
+   "buyer_gstin": null,
+   "doc_number": "B-4667",
+   "doc_date": "2025-10-29",
+   "line_items": [
+    {
+     "description": "Extension cord",
+     "quantity": "1",
+     "unit_price": 253950,
+     "amount": 253950
+    },
+    {
+     "description": "Printer toner",
+     "quantity": "3",
+     "unit_price": 357775,
+     "amount": 1073325
+    },
+    {
+     "description": "Notebook ruled",
+     "quantity": "1",
+     "unit_price": 84050,
+     "amount": 84050
+    }
+   ],
+   "subtotal": 1411325,
+   "cgst": 127019,
+   "sgst": 127019,
+   "igst": null,
+   "total": 1665363
+  }
+ },
+ {
+  "file": "bank_statement_01.pdf",
+  "split": "dev",
+  "layout": "branch",
+  "noisy": false,
+  "defect": "broken_balance",
+  "document": {
+   "doc_type": "bank_statement",
+   "bank_name": "Sample Sahakari Bank",
+   "account_holder": "Ravi Placeholder",
+   "account_number": "000000001518",
+   "period_start": "2026-03-01",
+   "period_end": "2026-03-28",
+   "opening_balance": 5177600,
+   "closing_balance": 4729725,
+   "transactions": [
+    {
+     "date": "2026-03-04",
+     "description": "INTEREST Sample Studio",
+     "debit": null,
+     "credit": 86100,
+     "balance": 5263700
+    },
+    {
+     "date": "2026-03-05",
+     "description": "NEFT OUT Placeholder Foods Pvt Ltd",
+     "debit": 299225,
+     "credit": null,
+     "balance": 4964475
+    },
+    {
+     "date": "2026-03-12",
+     "description": "ATM CASH Example Traders",
+     "debit": 218450,
+     "credit": null,
+     "balance": 4753725
+    },
+    {
+     "date": "2026-03-14",
+     "description": "UPI IN Paper Boat Cafe Sample",
+     "debit": null,
+     "credit": 295300,
+     "balance": 5049025
+    },
+    {
+     "date": "2026-03-17",
+     "description": "ATM CASH Imaginary Book House",
+     "debit": 344000,
+     "credit": null,
+     "balance": 4705025
+    },
+    {
+     "date": "2026-03-22",
+     "description": "UPI IN Example Traders",
+     "debit": null,
+     "credit": 172025,
+     "balance": 4877050
+    },
+    {
+     "date": "2026-03-25",
+     "description": "NEFT OUT Corner Kirana Demo Store",
+     "debit": 147325,
+     "credit": null,
+     "balance": 4729725
+    }
+   ]
+  }
+ },
+ {
+  "file": "bank_statement_02.pdf",
+  "split": "heldout",
+  "layout": "online",
+  "noisy": false,
+  "defect": "wrong_closing",
+  "document": {
+   "doc_type": "bank_statement",
+   "bank_name": "Sample Sahakari Bank",
+   "account_holder": "Kabir Examplewala",
+   "account_number": "000000003926",
+   "period_start": "2026-03-01",
+   "period_end": "2026-03-28",
+   "opening_balance": 6385700,
+   "closing_balance": 5840575,
+   "transactions": [
+    {
+     "date": "2026-03-18",
+     "description": "NEFT OUT Demo Retail LLP",
+     "debit": 377425,
+     "credit": null,
+     "balance": 6008275
+    },
+    {
+     "date": "2026-03-21",
+     "description": "ATM CASH Example Traders",
+     "debit": 168700,
+     "credit": null,
+     "balance": 5839575
+    },
+    {
+     "date": "2026-03-24",
+     "description": "NEFT OUT Corner Kirana Demo Store",
+     "debit": 62825,
+     "credit": null,
+     "balance": 5776750
+    },
+    {
+     "date": "2026-03-26",
+     "description": "CARD Paper Boat Cafe Sample",
+     "debit": 308600,
+     "credit": null,
+     "balance": 5468150
+    },
+    {
+     "date": "2026-03-28",
+     "description": "NEFT IN Paper Boat Cafe Sample",
+     "debit": null,
+     "credit": 367425,
+     "balance": 5835575
+    }
+   ]
+  }
+ },
+ {
+  "file": "bank_statement_03.png",
+  "split": "dev",
+  "layout": "branch",
+  "noisy": false,
+  "defect": "broken_balance",
+  "document": {
+   "doc_type": "bank_statement",
+   "bank_name": "Sample Sahakari Bank",
+   "account_holder": "Meena Sampleton",
+   "account_number": "000000003307",
+   "period_start": "2026-06-01",
+   "period_end": "2026-06-28",
+   "opening_balance": 2398300,
+   "closing_balance": 3093750,
+   "transactions": [
+    {
+     "date": "2026-06-14",
+     "description": "NEFT OUT Example Traders",
+     "debit": 58600,
+     "credit": null,
+     "balance": 2339700
+    },
+    {
+     "date": "2026-06-14",
+     "description": "NEFT IN Test Lane Medicals",
+     "debit": null,
+     "credit": 323250,
+     "balance": 2662950
+    },
+    {
+     "date": "2026-06-16",
+     "description": "INTEREST Corner Kirana Demo Store",
+     "debit": null,
+     "credit": 261250,
+     "balance": 2931900
+    },
+    {
+     "date": "2026-06-20",
+     "description": "INTEREST Sample Studio",
+     "debit": null,
+     "credit": 55000,
+     "balance": 2986900
+    },
+    {
+     "date": "2026-06-21",
+     "description": "NEFT IN Paper Boat Cafe Sample",
+     "debit": null,
+     "credit": 90600,
+     "balance": 3077500
+    },
+    {
+     "date": "2026-06-21",
+     "description": "NEFT IN Sample Studio",
+     "debit": null,
+     "credit": 16250,
+     "balance": 3093750
+    }
+   ]
+  }
+ },
+ {
+  "file": "bank_statement_04.png",
+  "split": "heldout",
+  "layout": "online",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "bank_statement",
+   "bank_name": "Bank of Nowhere",
+   "account_holder": "Ravi Placeholder",
+   "account_number": "000000004570",
+   "period_start": "2026-06-01",
+   "period_end": "2026-06-28",
+   "opening_balance": 5156000,
+   "closing_balance": 4771850,
+   "transactions": [
+    {
+     "date": "2026-06-02",
+     "description": "NEFT IN Sample Studio",
+     "debit": null,
+     "credit": 50950,
+     "balance": 5206950
+    },
+    {
+     "date": "2026-06-08",
+     "description": "NEFT OUT Example Traders",
+     "debit": 294350,
+     "credit": null,
+     "balance": 4912600
+    },
+    {
+     "date": "2026-06-09",
+     "description": "NEFT IN Placeholder Foods Pvt Ltd",
+     "debit": null,
+     "credit": 66150,
+     "balance": 4978750
+    },
+    {
+     "date": "2026-06-11",
+     "description": "UPI Demo Retail LLP",
+     "debit": 118900,
+     "credit": null,
+     "balance": 4859850
+    },
+    {
+     "date": "2026-06-23",
+     "description": "ATM CASH Corner Kirana Demo Store",
+     "debit": 398925,
+     "credit": null,
+     "balance": 4460925
+    },
+    {
+     "date": "2026-06-27",
+     "description": "NEFT IN Sample Studio",
+     "debit": null,
+     "credit": 310925,
+     "balance": 4771850
+    }
+   ]
+  }
+ },
+ {
+  "file": "bank_statement_05.jpg",
+  "split": "dev",
+  "layout": "branch",
+  "noisy": true,
+  "defect": null,
+  "document": {
+   "doc_type": "bank_statement",
+   "bank_name": "Bank of Nowhere",
+   "account_holder": "Ravi Placeholder",
+   "account_number": "000000005654",
+   "period_start": "2026-08-01",
+   "period_end": "2026-08-28",
+   "opening_balance": 3493000,
+   "closing_balance": 1889975,
+   "transactions": [
+    {
+     "date": "2026-08-06",
+     "description": "NEFT OUT Imaginary Book House",
+     "debit": 14650,
+     "credit": null,
+     "balance": 3478350
+    },
+    {
+     "date": "2026-08-09",
+     "description": "UPI Sample Studio",
+     "debit": 356100,
+     "credit": null,
+     "balance": 3122250
+    },
+    {
+     "date": "2026-08-25",
+     "description": "ATM CASH Sample Studio",
+     "debit": 314200,
+     "credit": null,
+     "balance": 2808050
+    },
+    {
+     "date": "2026-08-27",
+     "description": "ATM CASH Corner Kirana Demo Store",
+     "debit": 199125,
+     "credit": null,
+     "balance": 2608925
+    },
+    {
+     "date": "2026-08-27",
+     "description": "ATM CASH Sample Studio",
+     "debit": 336600,
+     "credit": null,
+     "balance": 2272325
+    },
+    {
+     "date": "2026-08-28",
+     "description": "CARD Placeholder Foods Pvt Ltd",
+     "debit": 382350,
+     "credit": null,
+     "balance": 1889975
+    }
+   ]
+  }
+ },
+ {
+  "file": "bank_statement_06.jpg",
+  "split": "dev",
+  "layout": "online",
+  "noisy": true,
+  "defect": null,
+  "document": {
+   "doc_type": "bank_statement",
+   "bank_name": "Sample Sahakari Bank",
+   "account_holder": "Asha Testperson",
+   "account_number": "000000002852",
+   "period_start": "2026-06-01",
+   "period_end": "2026-06-28",
+   "opening_balance": 8536300,
+   "closing_balance": 7548250,
+   "transactions": [
+    {
+     "date": "2026-06-01",
+     "description": "ATM CASH Corner Kirana Demo Store",
+     "debit": 380700,
+     "credit": null,
+     "balance": 8155600
+    },
+    {
+     "date": "2026-06-05",
+     "description": "NEFT OUT Corner Kirana Demo Store",
+     "debit": 160725,
+     "credit": null,
+     "balance": 7994875
+    },
+    {
+     "date": "2026-06-16",
+     "description": "CARD Corner Kirana Demo Store",
+     "debit": 291850,
+     "credit": null,
+     "balance": 7703025
+    },
+    {
+     "date": "2026-06-18",
+     "description": "CARD Imaginary Book House",
+     "debit": 55625,
+     "credit": null,
+     "balance": 7647400
+    },
+    {
+     "date": "2026-06-19",
+     "description": "CARD Imaginary Book House",
+     "debit": 83650,
+     "credit": null,
+     "balance": 7563750
+    },
+    {
+     "date": "2026-06-20",
+     "description": "UPI IN Demo Retail LLP",
+     "debit": null,
+     "credit": 165125,
+     "balance": 7728875
+    },
+    {
+     "date": "2026-06-20",
+     "description": "NEFT IN Sample Studio",
+     "debit": null,
+     "credit": 63400,
+     "balance": 7792275
+    },
+    {
+     "date": "2026-06-24",
+     "description": "UPI Test Lane Medicals",
+     "debit": 280350,
+     "credit": null,
+     "balance": 7511925
+    },
+    {
+     "date": "2026-06-24",
+     "description": "ATM CASH Sample Studio",
+     "debit": 117425,
+     "credit": null,
+     "balance": 7394500
+    },
+    {
+     "date": "2026-06-25",
+     "description": "UPI Test Lane Medicals",
+     "debit": 96125,
+     "credit": null,
+     "balance": 7298375
+    },
+    {
+     "date": "2026-06-28",
+     "description": "NEFT IN Imaginary Book House",
+     "debit": null,
+     "credit": 201425,
+     "balance": 7499800
+    },
+    {
+     "date": "2026-06-28",
+     "description": "NEFT IN Corner Kirana Demo Store",
+     "debit": null,
+     "credit": 48450,
+     "balance": 7548250
+    }
+   ]
+  }
+ },
+ {
+  "file": "bank_statement_07.pdf",
+  "split": "heldout",
+  "layout": "branch",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "bank_statement",
+   "bank_name": "Bank of Nowhere",
+   "account_holder": "Meena Sampleton",
+   "account_number": "000000005228",
+   "period_start": "2026-03-01",
+   "period_end": "2026-03-28",
+   "opening_balance": 6100200,
+   "closing_balance": 4414250,
+   "transactions": [
+    {
+     "date": "2026-03-01",
+     "description": "INTEREST Imaginary Book House",
+     "debit": null,
+     "credit": 167925,
+     "balance": 6268125
+    },
+    {
+     "date": "2026-03-01",
+     "description": "NEFT IN Corner Kirana Demo Store",
+     "debit": null,
+     "credit": 137025,
+     "balance": 6405150
+    },
+    {
+     "date": "2026-03-02",
+     "description": "CARD Sample Studio",
+     "debit": 18550,
+     "credit": null,
+     "balance": 6386600
+    },
+    {
+     "date": "2026-03-02",
+     "description": "INTEREST Placeholder Foods Pvt Ltd",
+     "debit": null,
+     "credit": 392650,
+     "balance": 6779250
+    },
+    {
+     "date": "2026-03-02",
+     "description": "ATM CASH Demo Retail LLP",
+     "debit": 19650,
+     "credit": null,
+     "balance": 6759600
+    },
+    {
+     "date": "2026-03-02",
+     "description": "UPI Imaginary Book House",
+     "debit": 372425,
+     "credit": null,
+     "balance": 6387175
+    },
+    {
+     "date": "2026-03-03",
+     "description": "CARD Test Lane Medicals",
+     "debit": 253250,
+     "credit": null,
+     "balance": 6133925
+    },
+    {
+     "date": "2026-03-04",
+     "description": "UPI Example Traders",
+     "debit": 236825,
+     "credit": null,
+     "balance": 5897100
+    },
+    {
+     "date": "2026-03-04",
+     "description": "NEFT IN Sample Studio",
+     "debit": null,
+     "credit": 357050,
+     "balance": 6254150
+    },
+    {
+     "date": "2026-03-05",
+     "description": "INTEREST Example Traders",
+     "debit": null,
+     "credit": 107800,
+     "balance": 6361950
+    },
+    {
+     "date": "2026-03-05",
+     "description": "UPI Placeholder Foods Pvt Ltd",
+     "debit": 204600,
+     "credit": null,
+     "balance": 6157350
+    },
+    {
+     "date": "2026-03-05",
+     "description": "UPI IN Demo Retail LLP",
+     "debit": null,
+     "credit": 56450,
+     "balance": 6213800
+    },
+    {
+     "date": "2026-03-06",
+     "description": "UPI Corner Kirana Demo Store",
+     "debit": 156350,
+     "credit": null,
+     "balance": 6057450
+    },
+    {
+     "date": "2026-03-06",
+     "description": "CARD Placeholder Foods Pvt Ltd",
+     "debit": 147550,
+     "credit": null,
+     "balance": 5909900
+    },
+    {
+     "date": "2026-03-06",
+     "description": "ATM CASH Imaginary Book House",
+     "debit": 143250,
+     "credit": null,
+     "balance": 5766650
+    },
+    {
+     "date": "2026-03-06",
+     "description": "UPI IN Placeholder Foods Pvt Ltd",
+     "debit": null,
+     "credit": 286500,
+     "balance": 6053150
+    },
+    {
+     "date": "2026-03-06",
+     "description": "NEFT OUT Demo Retail LLP",
+     "debit": 24325,
+     "credit": null,
+     "balance": 6028825
+    },
+    {
+     "date": "2026-03-06",
+     "description": "ATM CASH Imaginary Book House",
+     "debit": 40850,
+     "credit": null,
+     "balance": 5987975
+    },
+    {
+     "date": "2026-03-07",
+     "description": "NEFT IN Example Traders",
+     "debit": null,
+     "credit": 63125,
+     "balance": 6051100
+    },
+    {
+     "date": "2026-03-08",
+     "description": "INTEREST Example Traders",
+     "debit": null,
+     "credit": 358900,
+     "balance": 6410000
+    },
+    {
+     "date": "2026-03-08",
+     "description": "CARD Placeholder Foods Pvt Ltd",
+     "debit": 165050,
+     "credit": null,
+     "balance": 6244950
+    },
+    {
+     "date": "2026-03-09",
+     "description": "UPI IN Corner Kirana Demo Store",
+     "debit": null,
+     "credit": 42900,
+     "balance": 6287850
+    },
+    {
+     "date": "2026-03-09",
+     "description": "NEFT IN Demo Retail LLP",
+     "debit": null,
+     "credit": 183750,
+     "balance": 6471600
+    },
+    {
+     "date": "2026-03-09",
+     "description": "ATM CASH Demo Retail LLP",
+     "debit": 261850,
+     "credit": null,
+     "balance": 6209750
+    },
+    {
+     "date": "2026-03-09",
+     "description": "CARD Paper Boat Cafe Sample",
+     "debit": 242925,
+     "credit": null,
+     "balance": 5966825
+    },
+    {
+     "date": "2026-03-10",
+     "description": "INTEREST Demo Retail LLP",
+     "debit": null,
+     "credit": 9800,
+     "balance": 5976625
+    },
+    {
+     "date": "2026-03-10",
+     "description": "UPI IN Sample Studio",
+     "debit": null,
+     "credit": 267025,
+     "balance": 6243650
+    },
+    {
+     "date": "2026-03-11",
+     "description": "UPI Sample Studio",
+     "debit": 126225,
+     "credit": null,
+     "balance": 6117425
+    },
+    {
+     "date": "2026-03-11",
+     "description": "INTEREST Imaginary Book House",
+     "debit": null,
+     "credit": 76225,
+     "balance": 6193650
+    },
+    {
+     "date": "2026-03-11",
+     "description": "NEFT IN Corner Kirana Demo Store",
+     "debit": null,
+     "credit": 52200,
+     "balance": 6245850
+    },
+    {
+     "date": "2026-03-11",
+     "description": "NEFT IN Example Traders",
+     "debit": null,
+     "credit": 360400,
+     "balance": 6606250
+    },
+    {
+     "date": "2026-03-11",
+     "description": "CARD Example Traders",
+     "debit": 342200,
+     "credit": null,
+     "balance": 6264050
+    },
+    {
+     "date": "2026-03-12",
+     "description": "CARD Test Lane Medicals",
+     "debit": 65625,
+     "credit": null,
+     "balance": 6198425
+    },
+    {
+     "date": "2026-03-14",
+     "description": "NEFT IN Test Lane Medicals",
+     "debit": null,
+     "credit": 230900,
+     "balance": 6429325
+    },
+    {
+     "date": "2026-03-14",
+     "description": "INTEREST Demo Retail LLP",
+     "debit": null,
+     "credit": 231325,
+     "balance": 6660650
+    },
+    {
+     "date": "2026-03-14",
+     "description": "UPI IN Imaginary Book House",
+     "debit": null,
+     "credit": 13400,
+     "balance": 6674050
+    },
+    {
+     "date": "2026-03-14",
+     "description": "NEFT OUT Sample Studio",
+     "debit": 385900,
+     "credit": null,
+     "balance": 6288150
+    },
+    {
+     "date": "2026-03-14",
+     "description": "UPI Example Traders",
+     "debit": 37825,
+     "credit": null,
+     "balance": 6250325
+    },
+    {
+     "date": "2026-03-15",
+     "description": "INTEREST Placeholder Foods Pvt Ltd",
+     "debit": null,
+     "credit": 364100,
+     "balance": 6614425
+    },
+    {
+     "date": "2026-03-15",
+     "description": "UPI Example Traders",
+     "debit": 163850,
+     "credit": null,
+     "balance": 6450575
+    },
+    {
+     "date": "2026-03-16",
+     "description": "NEFT IN Placeholder Foods Pvt Ltd",
+     "debit": null,
+     "credit": 377925,
+     "balance": 6828500
+    },
+    {
+     "date": "2026-03-16",
+     "description": "UPI Corner Kirana Demo Store",
+     "debit": 131425,
+     "credit": null,
+     "balance": 6697075
+    },
+    {
+     "date": "2026-03-16",
+     "description": "CARD Paper Boat Cafe Sample",
+     "debit": 207825,
+     "credit": null,
+     "balance": 6489250
+    },
+    {
+     "date": "2026-03-17",
+     "description": "NEFT IN Demo Retail LLP",
+     "debit": null,
+     "credit": 252700,
+     "balance": 6741950
+    },
+    {
+     "date": "2026-03-17",
+     "description": "INTEREST Example Traders",
+     "debit": null,
+     "credit": 101700,
+     "balance": 6843650
+    },
+    {
+     "date": "2026-03-18",
+     "description": "NEFT OUT Sample Studio",
+     "debit": 10325,
+     "credit": null,
+     "balance": 6833325
+    },
+    {
+     "date": "2026-03-18",
+     "description": "ATM CASH Demo Retail LLP",
+     "debit": 221125,
+     "credit": null,
+     "balance": 6612200
+    },
+    {
+     "date": "2026-03-18",
+     "description": "INTEREST Demo Retail LLP",
+     "debit": null,
+     "credit": 9800,
+     "balance": 6622000
+    },
+    {
+     "date": "2026-03-19",
+     "description": "INTEREST Test Lane Medicals",
+     "debit": null,
+     "credit": 47100,
+     "balance": 6669100
+    },
+    {
+     "date": "2026-03-19",
+     "description": "NEFT OUT Placeholder Foods Pvt Ltd",
+     "debit": 220925,
+     "credit": null,
+     "balance": 6448175
+    },
+    {
+     "date": "2026-03-19",
+     "description": "INTEREST Demo Retail LLP",
+     "debit": null,
+     "credit": 17025,
+     "balance": 6465200
+    },
+    {
+     "date": "2026-03-20",
+     "description": "UPI IN Corner Kirana Demo Store",
+     "debit": null,
+     "credit": 136300,
+     "balance": 6601500
+    },
+    {
+     "date": "2026-03-20",
+     "description": "CARD Paper Boat Cafe Sample",
+     "debit": 168025,
+     "credit": null,
+     "balance": 6433475
+    },
+    {
+     "date": "2026-03-20",
+     "description": "CARD Corner Kirana Demo Store",
+     "debit": 99500,
+     "credit": null,
+     "balance": 6333975
+    },
+    {
+     "date": "2026-03-22",
+     "description": "ATM CASH Imaginary Book House",
+     "debit": 79225,
+     "credit": null,
+     "balance": 6254750
+    },
+    {
+     "date": "2026-03-23",
+     "description": "ATM CASH Corner Kirana Demo Store",
+     "debit": 143500,
+     "credit": null,
+     "balance": 6111250
+    },
+    {
+     "date": "2026-03-23",
+     "description": "INTEREST Demo Retail LLP",
+     "debit": null,
+     "credit": 313225,
+     "balance": 6424475
+    },
+    {
+     "date": "2026-03-23",
+     "description": "NEFT OUT Example Traders",
+     "debit": 183150,
+     "credit": null,
+     "balance": 6241325
+    },
+    {
+     "date": "2026-03-24",
+     "description": "ATM CASH Test Lane Medicals",
+     "debit": 228150,
+     "credit": null,
+     "balance": 6013175
+    },
+    {
+     "date": "2026-03-24",
+     "description": "CARD Imaginary Book House",
+     "debit": 13550,
+     "credit": null,
+     "balance": 5999625
+    },
+    {
+     "date": "2026-03-24",
+     "description": "UPI IN Test Lane Medicals",
+     "debit": null,
+     "credit": 115900,
+     "balance": 6115525
+    },
+    {
+     "date": "2026-03-25",
+     "description": "CARD Placeholder Foods Pvt Ltd",
+     "debit": 273150,
+     "credit": null,
+     "balance": 5842375
+    },
+    {
+     "date": "2026-03-25",
+     "description": "NEFT OUT Imaginary Book House",
+     "debit": 320925,
+     "credit": null,
+     "balance": 5521450
+    },
+    {
+     "date": "2026-03-25",
+     "description": "UPI Test Lane Medicals",
+     "debit": 247225,
+     "credit": null,
+     "balance": 5274225
+    },
+    {
+     "date": "2026-03-26",
+     "description": "ATM CASH Paper Boat Cafe Sample",
+     "debit": 279300,
+     "credit": null,
+     "balance": 4994925
+    },
+    {
+     "date": "2026-03-26",
+     "description": "ATM CASH Imaginary Book House",
+     "debit": 139925,
+     "credit": null,
+     "balance": 4855000
+    },
+    {
+     "date": "2026-03-27",
+     "description": "NEFT OUT Corner Kirana Demo Store",
+     "debit": 201050,
+     "credit": null,
+     "balance": 4653950
+    },
+    {
+     "date": "2026-03-27",
+     "description": "NEFT OUT Corner Kirana Demo Store",
+     "debit": 30200,
+     "credit": null,
+     "balance": 4623750
+    },
+    {
+     "date": "2026-03-28",
+     "description": "CARD Paper Boat Cafe Sample",
+     "debit": 268625,
+     "credit": null,
+     "balance": 4355125
+    },
+    {
+     "date": "2026-03-28",
+     "description": "INTEREST Paper Boat Cafe Sample",
+     "debit": null,
+     "credit": 59125,
+     "balance": 4414250
+    }
+   ]
+  }
+ },
+ {
+  "file": "bank_statement_08.pdf",
+  "split": "dev",
+  "layout": "online",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "bank_statement",
+   "bank_name": "Sample Sahakari Bank",
+   "account_holder": "Asha Testperson",
+   "account_number": "000000001160",
+   "period_start": "2026-01-01",
+   "period_end": "2026-01-28",
+   "opening_balance": 4869900,
+   "closing_balance": 371950,
+   "transactions": [
+    {
+     "date": "2026-01-01",
+     "description": "NEFT IN Placeholder Foods Pvt Ltd",
+     "debit": null,
+     "credit": 223700,
+     "balance": 5093600
+    },
+    {
+     "date": "2026-01-02",
+     "description": "NEFT IN Demo Retail LLP",
+     "debit": null,
+     "credit": 288125,
+     "balance": 5381725
+    },
+    {
+     "date": "2026-01-02",
+     "description": "UPI Placeholder Foods Pvt Ltd",
+     "debit": 318225,
+     "credit": null,
+     "balance": 5063500
+    },
+    {
+     "date": "2026-01-03",
+     "description": "CARD Example Traders",
+     "debit": 153425,
+     "credit": null,
+     "balance": 4910075
+    },
+    {
+     "date": "2026-01-03",
+     "description": "INTEREST Paper Boat Cafe Sample",
+     "debit": null,
+     "credit": 32550,
+     "balance": 4942625
+    },
+    {
+     "date": "2026-01-03",
+     "description": "NEFT OUT Example Traders",
+     "debit": 378500,
+     "credit": null,
+     "balance": 4564125
+    },
+    {
+     "date": "2026-01-04",
+     "description": "NEFT OUT Test Lane Medicals",
+     "debit": 320425,
+     "credit": null,
+     "balance": 4243700
+    },
+    {
+     "date": "2026-01-04",
+     "description": "UPI Placeholder Foods Pvt Ltd",
+     "debit": 217000,
+     "credit": null,
+     "balance": 4026700
+    },
+    {
+     "date": "2026-01-04",
+     "description": "INTEREST Example Traders",
+     "debit": null,
+     "credit": 216750,
+     "balance": 4243450
+    },
+    {
+     "date": "2026-01-05",
+     "description": "UPI Example Traders",
+     "debit": 256100,
+     "credit": null,
+     "balance": 3987350
+    },
+    {
+     "date": "2026-01-05",
+     "description": "NEFT IN Paper Boat Cafe Sample",
+     "debit": null,
+     "credit": 32000,
+     "balance": 4019350
+    },
+    {
+     "date": "2026-01-05",
+     "description": "CARD Sample Studio",
+     "debit": 327850,
+     "credit": null,
+     "balance": 3691500
+    },
+    {
+     "date": "2026-01-05",
+     "description": "NEFT IN Imaginary Book House",
+     "debit": null,
+     "credit": 71250,
+     "balance": 3762750
+    },
+    {
+     "date": "2026-01-06",
+     "description": "UPI Imaginary Book House",
+     "debit": 57000,
+     "credit": null,
+     "balance": 3705750
+    },
+    {
+     "date": "2026-01-07",
+     "description": "NEFT IN Sample Studio",
+     "debit": null,
+     "credit": 134850,
+     "balance": 3840600
+    },
+    {
+     "date": "2026-01-07",
+     "description": "INTEREST Sample Studio",
+     "debit": null,
+     "credit": 346125,
+     "balance": 4186725
+    },
+    {
+     "date": "2026-01-08",
+     "description": "INTEREST Sample Studio",
+     "debit": null,
+     "credit": 182350,
+     "balance": 4369075
+    },
+    {
+     "date": "2026-01-08",
+     "description": "UPI IN Example Traders",
+     "debit": null,
+     "credit": 249600,
+     "balance": 4618675
+    },
+    {
+     "date": "2026-01-09",
+     "description": "UPI Placeholder Foods Pvt Ltd",
+     "debit": 205200,
+     "credit": null,
+     "balance": 4413475
+    },
+    {
+     "date": "2026-01-09",
+     "description": "NEFT OUT Corner Kirana Demo Store",
+     "debit": 203400,
+     "credit": null,
+     "balance": 4210075
+    },
+    {
+     "date": "2026-01-10",
+     "description": "NEFT OUT Test Lane Medicals",
+     "debit": 325000,
+     "credit": null,
+     "balance": 3885075
+    },
+    {
+     "date": "2026-01-10",
+     "description": "NEFT OUT Placeholder Foods Pvt Ltd",
+     "debit": 123500,
+     "credit": null,
+     "balance": 3761575
+    },
+    {
+     "date": "2026-01-10",
+     "description": "NEFT IN Paper Boat Cafe Sample",
+     "debit": null,
+     "credit": 17625,
+     "balance": 3779200
+    },
+    {
+     "date": "2026-01-11",
+     "description": "INTEREST Corner Kirana Demo Store",
+     "debit": null,
+     "credit": 200450,
+     "balance": 3979650
+    },
+    {
+     "date": "2026-01-11",
+     "description": "NEFT IN Demo Retail LLP",
+     "debit": null,
+     "credit": 92600,
+     "balance": 4072250
+    },
+    {
+     "date": "2026-01-12",
+     "description": "NEFT IN Paper Boat Cafe Sample",
+     "debit": null,
+     "credit": 184200,
+     "balance": 4256450
+    },
+    {
+     "date": "2026-01-12",
+     "description": "CARD Test Lane Medicals",
+     "debit": 276725,
+     "credit": null,
+     "balance": 3979725
+    },
+    {
+     "date": "2026-01-13",
+     "description": "NEFT IN Corner Kirana Demo Store",
+     "debit": null,
+     "credit": 212050,
+     "balance": 4191775
+    },
+    {
+     "date": "2026-01-14",
+     "description": "UPI Corner Kirana Demo Store",
+     "debit": 243300,
+     "credit": null,
+     "balance": 3948475
+    },
+    {
+     "date": "2026-01-15",
+     "description": "NEFT OUT Example Traders",
+     "debit": 383750,
+     "credit": null,
+     "balance": 3564725
+    },
+    {
+     "date": "2026-01-16",
+     "description": "NEFT IN Imaginary Book House",
+     "debit": null,
+     "credit": 160150,
+     "balance": 3724875
+    },
+    {
+     "date": "2026-01-16",
+     "description": "INTEREST Example Traders",
+     "debit": null,
+     "credit": 156200,
+     "balance": 3881075
+    },
+    {
+     "date": "2026-01-16",
+     "description": "NEFT IN Test Lane Medicals",
+     "debit": null,
+     "credit": 161150,
+     "balance": 4042225
+    },
+    {
+     "date": "2026-01-16",
+     "description": "NEFT OUT Demo Retail LLP",
+     "debit": 209150,
+     "credit": null,
+     "balance": 3833075
+    },
+    {
+     "date": "2026-01-16",
+     "description": "NEFT OUT Demo Retail LLP",
+     "debit": 185750,
+     "credit": null,
+     "balance": 3647325
+    },
+    {
+     "date": "2026-01-17",
+     "description": "ATM CASH Placeholder Foods Pvt Ltd",
+     "debit": 398600,
+     "credit": null,
+     "balance": 3248725
+    },
+    {
+     "date": "2026-01-17",
+     "description": "UPI Example Traders",
+     "debit": 109600,
+     "credit": null,
+     "balance": 3139125
+    },
+    {
+     "date": "2026-01-17",
+     "description": "CARD Demo Retail LLP",
+     "debit": 225950,
+     "credit": null,
+     "balance": 2913175
+    },
+    {
+     "date": "2026-01-17",
+     "description": "CARD Sample Studio",
+     "debit": 136600,
+     "credit": null,
+     "balance": 2776575
+    },
+    {
+     "date": "2026-01-18",
+     "description": "NEFT IN Example Traders",
+     "debit": null,
+     "credit": 248825,
+     "balance": 3025400
+    },
+    {
+     "date": "2026-01-18",
+     "description": "NEFT OUT Example Traders",
+     "debit": 115225,
+     "credit": null,
+     "balance": 2910175
+    },
+    {
+     "date": "2026-01-18",
+     "description": "CARD Sample Studio",
+     "debit": 235225,
+     "credit": null,
+     "balance": 2674950
+    },
+    {
+     "date": "2026-01-19",
+     "description": "NEFT OUT Sample Studio",
+     "debit": 228200,
+     "credit": null,
+     "balance": 2446750
+    },
+    {
+     "date": "2026-01-19",
+     "description": "UPI IN Placeholder Foods Pvt Ltd",
+     "debit": null,
+     "credit": 41300,
+     "balance": 2488050
+    },
+    {
+     "date": "2026-01-19",
+     "description": "INTEREST Corner Kirana Demo Store",
+     "debit": null,
+     "credit": 69725,
+     "balance": 2557775
+    },
+    {
+     "date": "2026-01-19",
+     "description": "CARD Corner Kirana Demo Store",
+     "debit": 70050,
+     "credit": null,
+     "balance": 2487725
+    },
+    {
+     "date": "2026-01-19",
+     "description": "CARD Imaginary Book House",
+     "debit": 204500,
+     "credit": null,
+     "balance": 2283225
+    },
+    {
+     "date": "2026-01-19",
+     "description": "NEFT IN Example Traders",
+     "debit": null,
+     "credit": 161750,
+     "balance": 2444975
+    },
+    {
+     "date": "2026-01-19",
+     "description": "ATM CASH Placeholder Foods Pvt Ltd",
+     "debit": 369100,
+     "credit": null,
+     "balance": 2075875
+    },
+    {
+     "date": "2026-01-20",
+     "description": "INTEREST Placeholder Foods Pvt Ltd",
+     "debit": null,
+     "credit": 221150,
+     "balance": 2297025
+    },
+    {
+     "date": "2026-01-20",
+     "description": "CARD Example Traders",
+     "debit": 281225,
+     "credit": null,
+     "balance": 2015800
+    },
+    {
+     "date": "2026-01-20",
+     "description": "UPI Sample Studio",
+     "debit": 222050,
+     "credit": null,
+     "balance": 1793750
+    },
+    {
+     "date": "2026-01-20",
+     "description": "ATM CASH Demo Retail LLP",
+     "debit": 262350,
+     "credit": null,
+     "balance": 1531400
+    },
+    {
+     "date": "2026-01-21",
+     "description": "UPI IN Demo Retail LLP",
+     "debit": null,
+     "credit": 92600,
+     "balance": 1624000
+    },
+    {
+     "date": "2026-01-21",
+     "description": "CARD Demo Retail LLP",
+     "debit": 100350,
+     "credit": null,
+     "balance": 1523650
+    },
+    {
+     "date": "2026-01-22",
+     "description": "ATM CASH Placeholder Foods Pvt Ltd",
+     "debit": 360425,
+     "credit": null,
+     "balance": 1163225
+    },
+    {
+     "date": "2026-01-22",
+     "description": "NEFT OUT Placeholder Foods Pvt Ltd",
+     "debit": 174000,
+     "credit": null,
+     "balance": 989225
+    },
+    {
+     "date": "2026-01-22",
+     "description": "UPI IN Demo Retail LLP",
+     "debit": null,
+     "credit": 292250,
+     "balance": 1281475
+    },
+    {
+     "date": "2026-01-23",
+     "description": "ATM CASH Corner Kirana Demo Store",
+     "debit": 344150,
+     "credit": null,
+     "balance": 937325
+    },
+    {
+     "date": "2026-01-23",
+     "description": "INTEREST Corner Kirana Demo Store",
+     "debit": null,
+     "credit": 47025,
+     "balance": 984350
+    },
+    {
+     "date": "2026-01-25",
+     "description": "UPI IN Test Lane Medicals",
+     "debit": null,
+     "credit": 236700,
+     "balance": 1221050
+    },
+    {
+     "date": "2026-01-25",
+     "description": "ATM CASH Demo Retail LLP",
+     "debit": 185825,
+     "credit": null,
+     "balance": 1035225
+    },
+    {
+     "date": "2026-01-25",
+     "description": "CARD Sample Studio",
+     "debit": 302725,
+     "credit": null,
+     "balance": 732500
+    },
+    {
+     "date": "2026-01-25",
+     "description": "ATM CASH Demo Retail LLP",
+     "debit": 246025,
+     "credit": null,
+     "balance": 486475
+    },
+    {
+     "date": "2026-01-25",
+     "description": "INTEREST Sample Studio",
+     "debit": null,
+     "credit": 240425,
+     "balance": 726900
+    },
+    {
+     "date": "2026-01-26",
+     "description": "UPI Sample Studio",
+     "debit": 286550,
+     "credit": null,
+     "balance": 440350
+    },
+    {
+     "date": "2026-01-26",
+     "description": "UPI IN Demo Retail LLP",
+     "debit": null,
+     "credit": 374700,
+     "balance": 815050
+    },
+    {
+     "date": "2026-01-27",
+     "description": "NEFT OUT Example Traders",
+     "debit": 181300,
+     "credit": null,
+     "balance": 633750
+    },
+    {
+     "date": "2026-01-27",
+     "description": "NEFT OUT Example Traders",
+     "debit": 369950,
+     "credit": null,
+     "balance": 263800
+    },
+    {
+     "date": "2026-01-27",
+     "description": "INTEREST Paper Boat Cafe Sample",
+     "debit": null,
+     "credit": 108150,
+     "balance": 371950
+    }
+   ]
+  }
+ },
+ {
+  "file": "bank_statement_09.png",
+  "split": "heldout",
+  "layout": "branch",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "bank_statement",
+   "bank_name": "Sample Sahakari Bank",
+   "account_holder": "Kabir Examplewala",
+   "account_number": "000000007454",
+   "period_start": "2026-01-01",
+   "period_end": "2026-01-28",
+   "opening_balance": 4316000,
+   "closing_balance": 4201775,
+   "transactions": [
+    {
+     "date": "2026-01-06",
+     "description": "UPI IN Sample Studio",
+     "debit": null,
+     "credit": 176650,
+     "balance": 4492650
+    },
+    {
+     "date": "2026-01-10",
+     "description": "NEFT OUT Corner Kirana Demo Store",
+     "debit": 151025,
+     "credit": null,
+     "balance": 4341625
+    },
+    {
+     "date": "2026-01-16",
+     "description": "INTEREST Paper Boat Cafe Sample",
+     "debit": null,
+     "credit": 305800,
+     "balance": 4647425
+    },
+    {
+     "date": "2026-01-18",
+     "description": "CARD Demo Retail LLP",
+     "debit": 245125,
+     "credit": null,
+     "balance": 4402300
+    },
+    {
+     "date": "2026-01-21",
+     "description": "UPI Test Lane Medicals",
+     "debit": 200525,
+     "credit": null,
+     "balance": 4201775
+    }
+   ]
+  }
+ },
+ {
+  "file": "bank_statement_10.png",
+  "split": "dev",
+  "layout": "online",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "bank_statement",
+   "bank_name": "Bank of Nowhere",
+   "account_holder": "Kabir Examplewala",
+   "account_number": "000000003192",
+   "period_start": "2026-03-01",
+   "period_end": "2026-03-28",
+   "opening_balance": 1395200,
+   "closing_balance": 373600,
+   "transactions": [
+    {
+     "date": "2026-03-07",
+     "description": "CARD Test Lane Medicals",
+     "debit": 318300,
+     "credit": null,
+     "balance": 1076900
+    },
+    {
+     "date": "2026-03-07",
+     "description": "ATM CASH Sample Studio",
+     "debit": 68525,
+     "credit": null,
+     "balance": 1008375
+    },
+    {
+     "date": "2026-03-08",
+     "description": "NEFT OUT Placeholder Foods Pvt Ltd",
+     "debit": 263750,
+     "credit": null,
+     "balance": 744625
+    },
+    {
+     "date": "2026-03-15",
+     "description": "NEFT OUT Sample Studio",
+     "debit": 293400,
+     "credit": null,
+     "balance": 451225
+    },
+    {
+     "date": "2026-03-18",
+     "description": "UPI Placeholder Foods Pvt Ltd",
+     "debit": 323850,
+     "credit": null,
+     "balance": 127375
+    },
+    {
+     "date": "2026-03-28",
+     "description": "INTEREST Demo Retail LLP",
+     "debit": null,
+     "credit": 246225,
+     "balance": 373600
+    }
+   ]
+  }
+ },
+ {
+  "file": "bank_statement_11.jpg",
+  "split": "dev",
+  "layout": "branch",
+  "noisy": true,
+  "defect": null,
+  "document": {
+   "doc_type": "bank_statement",
+   "bank_name": "Sample Sahakari Bank",
+   "account_holder": "Meena Sampleton",
+   "account_number": "000000001034",
+   "period_start": "2026-08-01",
+   "period_end": "2026-08-28",
+   "opening_balance": 6314500,
+   "closing_balance": 5328725,
+   "transactions": [
+    {
+     "date": "2026-08-02",
+     "description": "UPI Corner Kirana Demo Store",
+     "debit": 316350,
+     "credit": null,
+     "balance": 5998150
+    },
+    {
+     "date": "2026-08-04",
+     "description": "CARD Example Traders",
+     "debit": 22800,
+     "credit": null,
+     "balance": 5975350
+    },
+    {
+     "date": "2026-08-06",
+     "description": "ATM CASH Imaginary Book House",
+     "debit": 337125,
+     "credit": null,
+     "balance": 5638225
+    },
+    {
+     "date": "2026-08-10",
+     "description": "CARD Demo Retail LLP",
+     "debit": 81725,
+     "credit": null,
+     "balance": 5556500
+    },
+    {
+     "date": "2026-08-11",
+     "description": "UPI Placeholder Foods Pvt Ltd",
+     "debit": 173425,
+     "credit": null,
+     "balance": 5383075
+    },
+    {
+     "date": "2026-08-20",
+     "description": "UPI IN Demo Retail LLP",
+     "debit": null,
+     "credit": 49900,
+     "balance": 5432975
+    },
+    {
+     "date": "2026-08-20",
+     "description": "UPI IN Corner Kirana Demo Store",
+     "debit": null,
+     "credit": 55350,
+     "balance": 5488325
+    },
+    {
+     "date": "2026-08-22",
+     "description": "CARD Placeholder Foods Pvt Ltd",
+     "debit": 49400,
+     "credit": null,
+     "balance": 5438925
+    },
+    {
+     "date": "2026-08-25",
+     "description": "NEFT OUT Placeholder Foods Pvt Ltd",
+     "debit": 110200,
+     "credit": null,
+     "balance": 5328725
+    }
+   ]
+  }
+ },
+ {
+  "file": "bank_statement_12.jpg",
+  "split": "heldout",
+  "layout": "online",
+  "noisy": true,
+  "defect": null,
+  "document": {
+   "doc_type": "bank_statement",
+   "bank_name": "Bank of Nowhere",
+   "account_holder": "Ravi Placeholder",
+   "account_number": "000000009854",
+   "period_start": "2026-04-01",
+   "period_end": "2026-04-28",
+   "opening_balance": 8900900,
+   "closing_balance": 7965900,
+   "transactions": [
+    {
+     "date": "2026-04-01",
+     "description": "UPI Corner Kirana Demo Store",
+     "debit": 130625,
+     "credit": null,
+     "balance": 8770275
+    },
+    {
+     "date": "2026-04-03",
+     "description": "UPI Test Lane Medicals",
+     "debit": 388150,
+     "credit": null,
+     "balance": 8382125
+    },
+    {
+     "date": "2026-04-05",
+     "description": "INTEREST Placeholder Foods Pvt Ltd",
+     "debit": null,
+     "credit": 294350,
+     "balance": 8676475
+    },
+    {
+     "date": "2026-04-05",
+     "description": "UPI Demo Retail LLP",
+     "debit": 36925,
+     "credit": null,
+     "balance": 8639550
+    },
+    {
+     "date": "2026-04-06",
+     "description": "UPI Paper Boat Cafe Sample",
+     "debit": 344600,
+     "credit": null,
+     "balance": 8294950
+    },
+    {
+     "date": "2026-04-10",
+     "description": "UPI Corner Kirana Demo Store",
+     "debit": 385825,
+     "credit": null,
+     "balance": 7909125
+    },
+    {
+     "date": "2026-04-10",
+     "description": "CARD Demo Retail LLP",
+     "debit": 351250,
+     "credit": null,
+     "balance": 7557875
+    },
+    {
+     "date": "2026-04-11",
+     "description": "NEFT IN Corner Kirana Demo Store",
+     "debit": null,
+     "credit": 18000,
+     "balance": 7575875
+    },
+    {
+     "date": "2026-04-12",
+     "description": "NEFT IN Placeholder Foods Pvt Ltd",
+     "debit": null,
+     "credit": 245450,
+     "balance": 7821325
+    },
+    {
+     "date": "2026-04-19",
+     "description": "NEFT OUT Test Lane Medicals",
+     "debit": 381050,
+     "credit": null,
+     "balance": 7440275
+    },
+    {
+     "date": "2026-04-22",
+     "description": "CARD Placeholder Foods Pvt Ltd",
+     "debit": 81000,
+     "credit": null,
+     "balance": 7359275
+    },
+    {
+     "date": "2026-04-24",
+     "description": "UPI IN Sample Studio",
+     "debit": null,
+     "credit": 273550,
+     "balance": 7632825
+    },
+    {
+     "date": "2026-04-26",
+     "description": "INTEREST Corner Kirana Demo Store",
+     "debit": null,
+     "credit": 164425,
+     "balance": 7797250
+    },
+    {
+     "date": "2026-04-26",
+     "description": "INTEREST Placeholder Foods Pvt Ltd",
+     "debit": null,
+     "credit": 168650,
+     "balance": 7965900
+    }
+   ]
+  }
+ },
+ {
+  "file": "bank_statement_13.pdf",
+  "split": "dev",
+  "layout": "branch",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "bank_statement",
+   "bank_name": "Sample Sahakari Bank",
+   "account_holder": "Kabir Examplewala",
+   "account_number": "000000001778",
+   "period_start": "2026-03-01",
+   "period_end": "2026-03-28",
+   "opening_balance": 2938800,
+   "closing_balance": 2572025,
+   "transactions": [
+    {
+     "date": "2026-03-03",
+     "description": "ATM CASH Imaginary Book House",
+     "debit": 303425,
+     "credit": null,
+     "balance": 2635375
+    },
+    {
+     "date": "2026-03-03",
+     "description": "UPI Sample Studio",
+     "debit": 312625,
+     "credit": null,
+     "balance": 2322750
+    },
+    {
+     "date": "2026-03-12",
+     "description": "INTEREST Example Traders",
+     "debit": null,
+     "credit": 5250,
+     "balance": 2328000
+    },
+    {
+     "date": "2026-03-13",
+     "description": "NEFT IN Sample Studio",
+     "debit": null,
+     "credit": 180200,
+     "balance": 2508200
+    },
+    {
+     "date": "2026-03-26",
+     "description": "UPI IN Corner Kirana Demo Store",
+     "debit": null,
+     "credit": 63825,
+     "balance": 2572025
+    }
+   ]
+  }
+ },
+ {
+  "file": "bank_statement_14.pdf",
+  "split": "heldout",
+  "layout": "online",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "bank_statement",
+   "bank_name": "Sample Sahakari Bank",
+   "account_holder": "Ravi Placeholder",
+   "account_number": "000000008079",
+   "period_start": "2026-04-01",
+   "period_end": "2026-04-28",
+   "opening_balance": 7970300,
+   "closing_balance": 7239475,
+   "transactions": [
+    {
+     "date": "2026-04-01",
+     "description": "UPI IN Imaginary Book House",
+     "debit": null,
+     "credit": 56225,
+     "balance": 8026525
+    },
+    {
+     "date": "2026-04-03",
+     "description": "INTEREST Imaginary Book House",
+     "debit": null,
+     "credit": 302325,
+     "balance": 8328850
+    },
+    {
+     "date": "2026-04-07",
+     "description": "UPI Paper Boat Cafe Sample",
+     "debit": 397125,
+     "credit": null,
+     "balance": 7931725
+    },
+    {
+     "date": "2026-04-14",
+     "description": "ATM CASH Example Traders",
+     "debit": 247200,
+     "credit": null,
+     "balance": 7684525
+    },
+    {
+     "date": "2026-04-18",
+     "description": "NEFT OUT Corner Kirana Demo Store",
+     "debit": 302850,
+     "credit": null,
+     "balance": 7381675
+    },
+    {
+     "date": "2026-04-21",
+     "description": "UPI Test Lane Medicals",
+     "debit": 142200,
+     "credit": null,
+     "balance": 7239475
+    }
+   ]
+  }
+ },
+ {
+  "file": "bank_statement_15.png",
+  "split": "dev",
+  "layout": "branch",
+  "noisy": false,
+  "defect": null,
+  "document": {
+   "doc_type": "bank_statement",
+   "bank_name": "Sample Sahakari Bank",
+   "account_holder": "Meena Sampleton",
+   "account_number": "000000001450",
+   "period_start": "2026-03-01",
+   "period_end": "2026-03-28",
+   "opening_balance": 4791400,
+   "closing_balance": 4152725,
+   "transactions": [
+    {
+     "date": "2026-03-06",
+     "description": "INTEREST Demo Retail LLP",
+     "debit": null,
+     "credit": 230625,
+     "balance": 5022025
+    },
+    {
+     "date": "2026-03-06",
+     "description": "NEFT IN Paper Boat Cafe Sample",
+     "debit": null,
+     "credit": 91525,
+     "balance": 5113550
+    },
+    {
+     "date": "2026-03-06",
+     "description": "NEFT OUT Corner Kirana Demo Store",
+     "debit": 265050,
+     "credit": null,
+     "balance": 4848500
+    },
+    {
+     "date": "2026-03-10",
+     "description": "ATM CASH Corner Kirana Demo Store",
+     "debit": 272650,
+     "credit": null,
+     "balance": 4575850
+    },
+    {
+     "date": "2026-03-15",
+     "description": "ATM CASH Test Lane Medicals",
+     "debit": 53700,
+     "credit": null,
+     "balance": 4522150
+    },
+    {
+     "date": "2026-03-17",
+     "description": "ATM CASH Paper Boat Cafe Sample",
+     "debit": 155625,
+     "credit": null,
+     "balance": 4366525
+    },
+    {
+     "date": "2026-03-17",
+     "description": "ATM CASH Paper Boat Cafe Sample",
+     "debit": 37625,
+     "credit": null,
+     "balance": 4328900
+    },
+    {
+     "date": "2026-03-19",
+     "description": "NEFT IN Paper Boat Cafe Sample",
+     "debit": null,
+     "credit": 343625,
+     "balance": 4672525
+    },
+    {
+     "date": "2026-03-23",
+     "description": "ATM CASH Example Traders",
+     "debit": 261950,
+     "credit": null,
+     "balance": 4410575
+    },
+    {
+     "date": "2026-03-23",
+     "description": "NEFT OUT Imaginary Book House",
+     "debit": 97900,
+     "credit": null,
+     "balance": 4312675
+    },
+    {
+     "date": "2026-03-24",
+     "description": "UPI Sample Studio",
+     "debit": 245250,
+     "credit": null,
+     "balance": 4067425
+    },
+    {
+     "date": "2026-03-27",
+     "description": "NEFT IN Corner Kirana Demo Store",
+     "debit": null,
+     "credit": 85300,
+     "balance": 4152725
+    }
+   ]
+  }
+ }
+]
