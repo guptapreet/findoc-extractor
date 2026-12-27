@@ -6,7 +6,7 @@ import zlib
 import pytest
 from PIL import Image
 
-from app import documents
+from app import documents, render_worker
 from app.documents import BadUpload, detect_type, to_pages
 from tests.samples import image_bytes, pdf_bytes
 
@@ -110,7 +110,13 @@ def test_the_worker_gets_no_environment(monkeypatch):
 def test_the_worker_can_not_use_unlimited_memory(monkeypatch):
     monkeypatch.setattr(documents, "MAX_IMAGE_PIXELS", 10**9)  # let the image past the size check
     big = io.BytesIO()
-    Image.new("L", (25_000, 25_000)).save(big, format="PNG")  # 625 MB once unpacked
+    # 144 megapixels: under Pillow's own decompression-bomb guard (~179 MP), which would refuse it
+    # with 413 before the memory limit is reached, but 432 MB once converted to RGB, over the
+    # worker's 400 MB cap. So only the memory limit can stop it.
+    side = 12_000
+    assert side * side < 2 * Image.MAX_IMAGE_PIXELS
+    assert side * side * 3 > render_worker.MAX_MEMORY
+    Image.new("L", (side, side)).save(big, format="PNG")
     assert refused(big.getvalue()) == 422
 
 
